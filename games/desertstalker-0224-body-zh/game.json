@@ -1,0 +1,32 @@
+{
+  "slug": "desertstalker-0224-body-zh",
+  "title": "DesertStalker 0.22.4 本体简中润色与补漏",
+  "author": "DesertStalker / ZetanDS",
+  "renpy_version": "8.4.1",
+  "language": "schinese",
+  "language_name": "简体中文",
+  "patch_version": 1,
+  "patch_layout": "script-override",
+  "installer": "ps1",
+  "shim": "zz_desertstalker_zh_body.rpy",
+  "player_readme": "RELEASE-README.md",
+  "base_translation": "发行方随 DesertStalker 0.22.4 提供的官方简体中文",
+  "coverage": {
+    "translated": 49830,
+    "total": 49830,
+    "verbatim": 7
+  },
+  "font_strategy": "game-bundled",
+  "font_assets": [],
+  "extra_checks": [
+    [
+      "python",
+      "tools/verify_body_zh.py"
+    ]
+  ],
+  "_coverage_note": "47,075 个故事翻译块 + 2,755 组字符串 = 49,830 条。AdanGC 模组的 301 条未计入，也不随本包发布。",
+  "_scope_note": "修订 DesertStalker 0.22.4 随游戏提供的官方简体中文，不是从英文重做整部作品，也不包含 AdanGC WT + Gallery 模组汉化。",
+  "kind_label": "本体简中修订",
+  "content_label": "官方简中润色与补漏",
+  "release_note": "修复 DesertStalker 0.22.4 官方简体中文中的漏译、人物名、变量、格式标签、UI 英文和简体书写不统一问题。"
+}

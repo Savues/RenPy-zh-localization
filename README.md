@@ -5,11 +5,12 @@ Ren'Py（视觉小说）游戏的中文汉化补丁。每个游戏一个独立�
 
 本仓库自己写下的每一句译文都由人工逐条撰写，**未使用任何机器翻译或在线翻译 API**。
 
-多数游戏的译文是从英文重译的。有两款不同：表中标 † 的 **That New Teacher** 和
-**Between Humanity** 是**发行方自带中文的修订版**——它们的基线是发行方自己随包发布的
-中文，本仓库做的是在基线上改错、统一术语和润色，不是从零重译。发行方对这两份基线的
-说法也不一样（That New Teacher 标了机翻图标，Between Humanity 自己标 `HUMAN_100`），
-两个补丁都照原样记录、各自的 `docs/translation-log.md` 里写清楚，**都不替发行方改口**。
+多数游戏的译文是从英文重译的。表中共有四款不同：标 † 的 **60 Days Of Us 3.1.3**、
+**That New Teacher 0.9.0**、**Between Humanity 0.3.3** 和 **DesertStalker 0.22.4**
+是**发行方自带中文的修订版**——它们的基线是发行方随包发布的中文，本仓库做的是在基线上
+改错、统一术语和润色，不是从零重译。发行方对各自基线的说法并不一致（That New Teacher
+标了机翻图标，Between Humanity 自己标 `HUMAN_100`），各补丁都照原样记录、在各自的
+`docs/translation-log.md` 或 `docs/repair-log.md` 里写清楚，**都不替发行方改口**。
 
 ## 已收录
 
@@ -23,6 +24,7 @@ Ren'Py（视觉小说）游戏的中文汉化补丁。每个游戏一个独立�
 | [Clown Squad 0.1 Part 1](games/clownsquad-01-part1/) | Astreon | 简体中文 | translate 块 | ✅ 100% | 5,034 条 |
 | [Cosy Cafe 0.14.2](games/cosycafe-0142/) | Cosy Creator | 简体中文 | 脚本覆盖 | ✅ 100% | 32,639 条 |
 | [DesertStalker 0.21.4 — AdanGC WT + Gallery 模组汉化包（非游戏本体）](games/desertstalker-0214-adangc-mod-zh/) | DesertStalker / AdanGC Mods & Ripson | 简体中文 | 脚本覆盖 | ✅ 100% | 301 条 |
+| [DesertStalker 0.22.4 本体简中润色与补漏](games/desertstalker-0224-body-zh/) | DesertStalker / ZetanDS | 简体中文 | 脚本覆盖 † | ✅ 100%（7 条保留原文） | 49,830 条 |
 | [DropOut Saga 0.12.0b](games/dropout-saga-0120/) | LazyBloodLines | 简体中文 | 脚本覆盖 | ✅ 100%（273 条保留原文） | 15,214 条 |
 | [Eden Chapter 5](games/eden-chapter5/) | FnB Productions | 简体中文 | translate 块 | ✅ 100% | 15,713 条 |
 | [That New Teacher 0.9.0](games/newteacher-090/) | RogueOne | 简体中文 | 脚本覆盖 † | ✅ 100%（123 条保留原文） | 19,112 条 |
@@ -49,7 +51,8 @@ Ren'Py（视觉小说）游戏的中文汉化补丁。每个游戏一个独立�
 > 两种都是这个仓库认的方案，不存在哪条是标准、哪条是例外。新游戏选哪条，见
 > [`docs/adding-a-game.md`](docs/adding-a-game.md)。
 >
-> † 方案列带 † 的两款不是重译，是发行方自带中文的修订版。覆盖率的分母是那棵
+> † 方案列带 † 的四款不是重译，是发行方自带中文的修订版。覆盖率的分母是那棵基线中文树
+> 里的全部可译条目，修订范围和各补丁自己的覆盖口径分别记录在 `game.json` 与 `docs/`。
 >
 > 上面这张表由 `python tools/games.py --readme` 从 `games/` 生成，两个标记之间的内容不要手改。
 > `check_links.py` 会核对它有没有过期。
@@ -153,7 +156,7 @@ python tools/uninstall.py "C:\Games\Eden-Chapter5-pc" --game eden-chapter5
 
 ## 工具链
 
-`--game <slug>` 用来指定操作哪个游戏。仓库里只有一个游戏时可以省略；现在有三个，
+`--game <slug>` 用来指定操作哪个游戏。仓库里只有一个游戏时可以省略；当前有 19 个游戏条目，
 `games.py`、`check_links.py`、`publish_release.py` 之外的工具**必须带上**，否则会报错
 并列出可用的 slug。
 

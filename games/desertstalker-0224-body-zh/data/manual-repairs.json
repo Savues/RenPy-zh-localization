@@ -1,0 +1,520 @@
+[
+  {
+    "file": "scripts/01_variables.rpy",
+    "line": 19,
+    "source": " (whispering)",
+    "before": " (whispering)",
+    "after": "（低声）"
+  },
+  {
+    "file": "scripts/01_variables.rpy",
+    "line": 539,
+    "source": "Keen",
+    "before": "热心",
+    "after": "基恩"
+  },
+  {
+    "file": "scripts/01_variables.rpy",
+    "line": 543,
+    "source": "Towser",
+    "before": "大狗",
+    "after": "陶瑟"
+  },
+  {
+    "file": "scripts/basement.rpy",
+    "line": 1561,
+    "source": "Now that you're ready, you approach her...",
+    "before": "Now that you're ready, you approach her...",
+    "after": "既然你已经准备好了，便朝她走去..."
+  },
+  {
+    "file": "scripts/basement.rpy",
+    "line": 1567,
+    "source": "[A], stand up.",
+    "before": "[A], stand up.",
+    "after": "[A]，站起来。"
+  },
+  {
+    "file": "scripts/basement.rpy",
+    "line": 2593,
+    "source": "Ahh...",
+    "before": "a ...",
+    "after": "啊..."
+  },
+  {
+    "file": "scripts/basement.rpy",
+    "line": 9321,
+    "source": "Fairy",
+    "before": "Fairy",
+    "after": "仙女"
+  },
+  {
+    "file": "scripts/codex_content.rpy",
+    "line": 55,
+    "source": "She is a slave who appears to be quite content with her status. Her heritage seems to be tied to one of the northernmost regions of Old Europe, As generations went by, she seems to retain the persistently pale skin and blonde hair of her ancestors, and even remembers some of the language they spoke. It is remarkable, what people who find themselves in slavery are able to pass on despite their hardships. Born into slavery, she has learned to be an accomplished servant and house maid; to the point that her docile nature and her skills have seen her elevated to serving at the Queen's palace. She is in fact a gift from Queen Merneith, for services rendered. I have observed her carefully, as has my wife. She gladly pledged her life and her service to my House, and by all accounts seems to be committed to proving herself. She is an adult woman, closer to my wife in age, than to my [persistent.da]s, and seems to be well versed in many ways. Her exotic looks are striking.",
+    "before": "She is a slave who appears to be quite content with her status. Her heritage seems to be tied to one of the northernmost regions of Old Europe, As generations went by, she seems to retain the persistently pale skin and blonde hair of her ancestors, and even remembers some of the language they spoke. It is remarkable, what people who find themselves in slavery are able to pass on despite their hardships. Born into slavery, she has learned to be an accomplished servant and house maid; to the point that her docile nature and her skills have seen her elevated to serving at the Queen's palace. She is in fact a gift from Queen Merneith, for services rendered. I have observed her carefully, as has my wife. She gladly pledged her life and her service to my House, and by all accounts seems to be committed to proving herself. She is an adult woman, closer to my wife in age, than to my [persistent.da]s, and seems to be well versed in many ways. Her exotic looks are striking.",
+    "after": "她是个奴隶，却对自己的身份相当知足。她的血统可以追溯到旧欧洲最北端的某个地区。世代流转，她仍保留着祖先那经久不褪的雪白肌肤与淡金发色，甚至还记得些许祖辈的语言。身处奴役之中的人，竟仍能在苦难之间把这些东西传承下来，实在令人惊叹。生而为奴的她，早已练就娴熟的仆人与管家本领；温顺的性情与出众的技艺，甚至让她获得了进宫侍奉女王的资格。事实上，她是梅莉奈茨女王赐给我的谢礼。我和妻子都仔细观察过她。她心甘情愿地将生命与忠诚献给我的家族，从种种表现来看，也一心想要证明自己的价值。她已是成年女性，年龄更接近我的妻子而非我的[persistent.da]们，而且在许多方面似乎都很精通。她那充满异域风情的容貌，格外引人注目。"
+  },
+  {
+    "file": "scripts/codex_content.rpy",
+    "line": 59,
+    "source": "I found her in chains, in the depths of the main Decayed settlement in Old Cairo. She was handed to me almost gift wrapped. A broken gift that barely spoke or seemed to understand her surroundings.\\n\\nI think she was abused and used for so long that a part of her took refuge in the mind of a small child-like creature, responding to basic needs by learned impulse, and running on fear rather than sustenance.\\n\\nAs I write this, the only thing she seems to understand is violence inflicted upon her, and she responds by trading fear with lust, clearly used to making herself available as a way to survive the day.\\n\\nWhat is true is that she is a remarkable beauty, with features that are uncommon and a skin that seems to bruise with exposition to the sun more than it did when she lived in the fumes of Old Cairo.\\n\\nHer fiery red curls are such a rarity that she would stand out even if nothing else of her was visible. Women who try to dye their hair to look like that simply never match the real deal. Time will tell what will happen to her, or whether I will grow tired of her.",
+    "before": "I found her in chains, in the depths of the main Decayed settlement in Old Cairo. She was handed to me almost gift wrapped. A broken gift that barely spoke or seemed to understand her surroundings.\\n\\nI think she was abused and used for so long that a part of her took refuge in the mind of a small child-like creature, responding to basic needs by learned impulse, and running on fear rather than sustenance.\\n\\nAs I write this, the only thing she seems to understand is violence inflicted upon her, and she responds by trading fear with lust, clearly used to making herself available as a way to survive the day.\\n\\nWhat is true is that she is a remarkable beauty, with features that are uncommon and a skin that seems to bruise with exposition to the sun more than it did when she lived in the fumes of Old Cairo.\\n\\nHer fiery red curls are such a rarity that she would stand out even if nothing else of her was visible. Women who try to dye their hair to look like that simply never match the real deal. Time will tell what will happen to her, or whether I will grow tired of her.",
+    "after": "我是在古开罗最大的尸鬼定居点深处、戴着镣铐找到她的。她几乎像一件包装好的礼物被交到我手中。这是一件破碎的礼物，几乎不会说话，似乎也不理解周遭的一切。\\n\\n我想，她遭受的虐待与凌辱持续得太久，以至于一部分心智躲进了一个孩童般的存在里，只凭习得的本能回应基本需求，靠恐惧而非食物支撑自己。\\n\\n写下这些时，她似乎唯一能理解的就是施加在身上的暴力；而她对此的回应，是用情欲交换恐惧。她显然早已习惯献出身体，只为熬过每一天。\\n\\n不可否认，她美得惊人：五官罕见，肌肤在阳光下比生活在古开罗毒雾中时更容易留下瘀伤。\\n\\n她那火焰般的红色卷发极为稀有；哪怕遮住她身上其他一切，也足以让她格外显眼。那些想把头发染成同样颜色的女人，永远比不过天生的发色。时间会告诉我们，她将来会怎样，或者我是否会厌倦她。"
+  },
+  {
+    "file": "scripts/codex_content.rpy",
+    "line": 71,
+    "source": "Ivy",
+    "before": "Ivy",
+    "after": "常青藤"
+  },
+  {
+    "file": "scripts/codex_content.rpy",
+    "line": 111,
+    "source": "Brash, aggressive, intelligent and voracious are some of the traits this woman possesses in abundance. She's one of the leaders of the Raiders, and one of the few people of Asian descent I know.\\n\\nShe and her sister Asha seem to be at the head of one of the stronger Raider groups. Both have a debt towards me, and it is in my best interest to remind them of that occasionally.",
+    "before": "Brash, aggressive, intelligent and voracious are some of the traits this woman possesses in abundance. She's one of the leaders of the Raiders, and one of the few people of Asian descent I know.\\n\\nShe and her sister Asha seem to be at the head of one of the stronger Raider groups. Both have a debt towards me, and it is in my best interest to remind them of that occasionally.",
+    "after": "鲁莽、好斗、聪明、贪婪，这些特质在这个女人身上体现得淋漓尽致。她是掠夺者首领之一，也是我认识为数不多的亚裔。\\n\\n她与妹妹[As]统领着一支较为强悍的掠夺者帮派。姐妹俩都欠我人情，适时提醒对彼此都有好处。"
+  },
+  {
+    "file": "scripts/codex_content.rpy",
+    "line": 119,
+    "source": "Kitty",
+    "before": "Kitty",
+    "after": "小猫咪"
+  },
+  {
+    "file": "scripts/codex_content.rpy",
+    "line": 127,
+    "source": "Only recently have I found out that the few mutants that still live in these parts are trying to organise themselves to look out for one another. Fangs, one of their leaders, if not their main leader, is an impressive creature.\\n\\nTeeth as sharp as razors, which explains her name, she is a hot blooded soldier who is confrontational, physical but also strategically minded. I should try to understand her long term objectives better, and find out where she got her training from. That might give me a better insight into her personality and motives.\\n\\nShe does not like the Queen, for what she represents, for her role in society and the oppression of mutants that occurs in her name, but I don't think she actually thinks much about the queen herself, as a person. Under the circumstances, I can't blame her.",
+    "before": "Only recently have I found out that the few mutants that still live in these parts are trying to organise themselves to look out for one another. Fangs, one of their leaders, if not their main leader, is an impressive creature.\\n\\nTeeth as sharp as razors, which explains her name, she is a hot blooded soldier who is confrontational, physical but also strategically minded. I should try to understand her long term objectives better, and find out where she got her training from. That might give me a better insight into her personality and motives.\\n\\nShe does not like the Queen, for what she represents, for her role in society and the oppression of mutants that occurs in her name, but I don't think she actually thinks much about the queen herself, as a person. Under the circumstances, I can't blame her.",
+    "after": "最近我才发现，仍生活在这片区域的少数变种人正尝试组织起来，互相照应。獠牙是他们的一位首领，就算不是最高领袖，也是个非同寻常的人物。\\n\\n她牙齿锋利如剃刀，这也正是她名字的由来。她是个热血战士，性格强势，惯于动手，但也在努力培养战略思维。我应该试着更深入地了解她的长远目标，并查清她受训的背景。这样或许能让我更透彻地洞察她的为人与动机。\\n\\n她厌恶女王，厌恶她所代表的阶级、社会角色，以及那些假借女王名义对变种人进行的压迫。不过我觉得，她对女王本人倒未必有多少成见。这种情况下，我实在没法责怪她。"
+  },
+  {
+    "file": "scripts/convis_ain.rpy",
+    "line": 553,
+    "source": "[persistent.mom!c] told me auntie might come visit soon, and I can't remember the last time I saw her.",
+    "before": "[persistent.mom]跟我说阿姨最近可能要来拜访，可我都不记得上次见她是什么时候了。",
+    "after": "[persistent.mom!c]跟我说阿姨最近可能要来拜访，可我都不记得上次见她是什么时候了。"
+  },
+  {
+    "file": "scripts/credits.rpy",
+    "line": 19,
+    "source": "{size=22}\\nDeveloped by: ZetanDS\\nRenders & Animations: ZetanDS, Hadham\\nStory: ZetanDS\\nDialogues: ZetanDS, CynicalADM\\nCode: Paz\\nUI: Paz, Hadham\\n\\nCommunity translators:\\nSpanish: Darax\\nRussian: Kasatik\\nItalian: Eagle1900\\nSimplified Chinese: Aler, Wert\\nTraditional Chinese: AHHCrazy\\nTurkish: BoxxO\\nFrench: Gryff\\n\\nAnd a sincere thank you to the community for their continued support, helpful bug reports, and constructive discussions!\\n\\nMade with {a=https://www.renpy.org/}Ren'Py{/a} [renpy.version_only]\\n{size=18}[renpy.license!t]{/size}\\n\\nRenders created with Daz3d\\n",
+    "before": "开发者: ZetanDS\\n渲染 & 动画: ZetanDS, Hadham\\n剧情: ZetanDS\\n对话: ZetanDS, CynicalADM\\n代码: Paz\\nUI设计: Paz, Hadham\\n\\n社区翻译:\\n西班牙语: Darax\\n俄罗斯语: Kasatik\\n意大利语: Eagle1900\\n简体中文: Aler, Wert\\n繁体中文: AHHCrazy\\n土耳其语: BoxxO\\n法语: Gryff\\n\\n衷心感谢社区玩家们的持续支持、错误反馈以及建议!\\n\\n制作引擎: {a=https://www.renpy.org/}Ren'Py{/a} [renpy.version_only]\\n{size=18}[renpy.license!t]{/size}\\n使用 Daz3d 制作的渲染图\\n",
+    "after": "{size=22}开发者: ZetanDS\\n渲染 & 动画: ZetanDS, Hadham\\n剧情: ZetanDS\\n对话: ZetanDS, CynicalADM\\n代码: Paz\\nUI设计: Paz, Hadham\\n\\n社区翻译:\\n西班牙语: Darax\\n俄罗斯语: Kasatik\\n意大利语: Eagle1900\\n简体中文: Aler, Wert\\n繁体中文: AHHCrazy\\n土耳其语: BoxxO\\n法语: Gryff\\n\\n衷心感谢社区玩家们的持续支持、错误反馈以及建议！\\n\\n制作引擎: {a=https://www.renpy.org/}Ren'Py{/a} [renpy.version_only]\\n{size=18}[renpy.license!t]{/size}\\n使用 Daz3d 制作的渲染图\\n{/size}"
+  },
+  {
+    "file": "scripts/credits.rpy",
+    "line": 31,
+    "source": "\\nMusic:{size=22}\\nThe music used in the game is either released under a CC / CCA license and listed down below\\nor purchased from marketplaces for digital assets.\\nShould that not be the case, it was not my intention to spread your work without permission.\\nPlease contact me to be properly accredited or have your works removed from the game if you wish.\\n\\nI am not affiliated with the creators in any way, and I do not claim ownership over their respective creations.\\n{/size}\\nCC / CCA Artists:{size=22}\\n- {a=https://www.youtube.com/channel/UC1KJEk-EZMmDF9DJKMK5OCQ}Aim to Head Official{/a}\\n- {a=https://www.youtube.com/user/teknoaxe}TeknoAXE's Royalty Free Music{/a}\\n- {a=https://www.youtube.com/channel/UCd9s9Vq6aGYSRNjlTpZa3pA}The Sound Club{/a}\\n- {a=https://www.youtube.com/user/VivEKhsihbA}Vivek Abhishek{/a}\\n- {a=https://www.youtube.com/channel/UC_6hQy4elsyHhCOskZo0U5g}White Bat Audio{/a}\\n- {a=https://www.youtube.com/c/WhitesandComposer/featured}Whitesand{/a}\\n- {a=https://www.youtube.com/c/kmmusic/featured}Kevin MacLeod{/a}\\n{/size}\\n\\n------------------------------------------------------\\n{size=30}{color=#9f8461}S{/color}{/size}ounds are partly provided by freesound.org and mixkit.co under the creative commons or attribution license and acquired from other marketplaces for digital assets.\\n\\nCCA Sounds:{size=22}\\n- Large Crash by Cgeffex\\n- Car Breaking Skid 01 by Medartimus\\n- Car start by enric592\\n- 2 Car horns by alukahn\\n- WoodenFloorFootsteps_Boots_02 by Lex777\\n- Neon ON OFF by SkyernAklea\\n- horror ambience LONG 190624_0042 by klankbeeld\\n- Door sheet metal by cdrk\\n- RoomTone EmptyClassRoom 01 by {a=http://www.freesound.org/people/klankbeeld}klankbeeld{/a}\\n- Nasty Knife Stab 2 by {a=https://freesound.org/people/Aris621}Aris621{/a}\\n{/size}\\n",
+    "before": "\\n音乐:{size=22}\\n游戏所使用的音乐均遵循CC/CCA许可协议(具体列表如下)\\n或购自数字资产市场。\\n若非上述情况，则非本人有意未经许可传播您的作品。\\n若您希望获得署名或要求将作品从游戏中移除，请随时联系我。\\n\\n本人与相关创作者无任何隶属关系，亦不对其作品主张所有权。\\n{/size}\\nCC / CCA Artists:{size=22}\\n- {a=https://www.youtube.com/channel/UC1KJEk-EZMmDF9DJKMK5OCQ}Aim to Head Official{/a}\\n- {a=https://www.youtube.com/user/teknoaxe}TeknoAXE's Royalty Free Music{/a}\\n- {a=https://www.youtube.com/channel/UCd9s9Vq6aGYSRNjlTpZa3pA}The Sound Club{/a}\\n- {a=https://www.youtube.com/user/VivEKhsihbA}Vivek Abhishek{/a}\\n- {a=https://www.youtube.com/channel/UC_6hQy4elsyHhCOskZo0U5g}White Bat Audio{/a}\\n- {a=https://www.youtube.com/c/WhitesandComposer/featured}Whitesand{/a}\\n- {a=https://www.youtube.com/c/kmmusic/featured}Kevin MacLeod{/a}\\n{/size}\\n\\n------------------------------------------------------\\n部分音效源自freesound.org和mixkit.co的创作分享或署名许可资源，其余购自其他数字资产市场。\\n\\nCCA Sounds:{size=22}\\n- Large Crash by Cgeffex\\n- Car Breaking Skid 01 by Medartimus\\n- Car start by enric592\\n- 2 Car horns by alukahn\\n- WoodenFloorFootsteps_Boots_02 by Lex777\\n- Neon ON OFF by SkyernAklea\\n- horror ambience LONG 190624_0042 by klankbeeld\\n- Door sheet metal by cdrk\\n- RoomTone EmptyClassRoom 01 by {a=http://www.freesound.org/people/klankbeeld}klankbeeld{/a}\\n- Nasty Knife Stab 2 by {a=https://freesound.org/people/Aris621}Aris621{/a}\\n{/size}\\n",
+    "after": "\\n音乐:{size=22}\\n游戏所使用的音乐均遵循CC/CCA许可协议(具体列表如下)\\n或购自数字资产市场。\\n若非上述情况，则非本人有意未经许可传播您的作品。\\n若您希望获得署名或要求将作品从游戏中移除，请随时联系我。\\n\\n本人与相关创作者无任何隶属关系，亦不对其作品主张所有权。\\n{/size}\\nCC / CCA Artists:{size=22}\\n- {a=https://www.youtube.com/channel/UC1KJEk-EZMmDF9DJKMK5OCQ}Aim to Head Official{/a}\\n- {a=https://www.youtube.com/user/teknoaxe}TeknoAXE's Royalty Free Music{/a}\\n- {a=https://www.youtube.com/channel/UCd9s9Vq6aGYSRNjlTpZa3pA}The Sound Club{/a}\\n- {a=https://www.youtube.com/user/VivEKhsihbA}Vivek Abhishek{/a}\\n- {a=https://www.youtube.com/channel/UC_6hQy4elsyHhCOskZo0U5g}White Bat Audio{/a}\\n- {a=https://www.youtube.com/c/WhitesandComposer/featured}Whitesand{/a}\\n- {a=https://www.youtube.com/c/kmmusic/featured}Kevin MacLeod{/a}\\n{/size}\\n\\n------------------------------------------------------\\n{size=30}{color=#9f8461}部{/color}{/size}分音效源自freesound.org和mixkit.co的创作分享或署名许可资源，其余购自其他数字资产市场。\\n\\nCCA Sounds:{size=22}\\n- Large Crash by Cgeffex\\n- Car Breaking Skid 01 by Medartimus\\n- Car start by enric592\\n- 2 Car horns by alukahn\\n- WoodenFloorFootsteps_Boots_02 by Lex777\\n- Neon ON OFF by SkyernAklea\\n- horror ambience LONG 190624_0042 by klankbeeld\\n- Door sheet metal by cdrk\\n- RoomTone EmptyClassRoom 01 by {a=http://www.freesound.org/people/klankbeeld}klankbeeld{/a}\\n- Nasty Knife Stab 2 by {a=https://freesound.org/people/Aris621}Aris621{/a}\\n{/size}\\n"
+  },
+  {
+    "file": "scripts/custom_screens.rpy",
+    "line": 15,
+    "source": "Confirm",
+    "before": "Confirm",
+    "after": "确认"
+  },
+  {
+    "file": "scripts/custom_screens.rpy",
+    "line": 19,
+    "source": "Edit Details",
+    "before": "Edit Details",
+    "after": "编辑资料"
+  },
+  {
+    "file": "scripts/day1.rpy",
+    "line": 4951,
+    "source": "Zahra",
+    "before": "Zahra",
+    "after": "扎赫拉"
+  },
+  {
+    "file": "scripts/day1.rpy",
+    "line": 4963,
+    "source": "Ain",
+    "before": "Ain",
+    "after": "艾因"
+  },
+  {
+    "file": "scripts/day1.rpy",
+    "line": 5019,
+    "source": "Shani",
+    "before": "Shani",
+    "after": "莎妮"
+  },
+  {
+    "file": "scripts/day10.rpy",
+    "line": 37,
+    "source": "After what they did to Keen and Towser, I can't risk sending yet another group there.",
+    "before": "想想他们对热心和大狗做的事，我不能再冒险派另一支队伍过去。",
+    "after": "想想他们对基恩和陶瑟做的事，我不能再冒险派另一支队伍过去。"
+  },
+  {
+    "file": "scripts/day10.rpy",
+    "line": 517,
+    "source": "Towser and Keen died because they wanted to speak to Mother about working with the Hive.",
+    "before": "大狗和热心的死，就是因为他们想和母亲谈与蜂巢合作的事。",
+    "after": "陶瑟和基恩的死，就是因为他们想和母亲谈与蜂巢合作的事。"
+  },
+  {
+    "file": "scripts/day10.rpy",
+    "line": 685,
+    "source": "You are right, [persistent.player_name]. Keen and Towser gave their lives for this. That should mean something.",
+    "before": "你说得对，[persistent.player_name]。热心和大狗为此献出了生命，这份牺牲不该白费。",
+    "after": "你说得对，[persistent.player_name]。基恩和陶瑟为此献出了生命，这份牺牲不该白费。"
+  },
+  {
+    "file": "scripts/day10.rpy",
+    "line": 1093,
+    "source": "Is that... Keen?",
+    "before": "那是...热心?",
+    "after": "那是...基恩？"
+  },
+  {
+    "file": "scripts/day10.rpy",
+    "line": 1105,
+    "source": "Even knowing that Keen and Towser had not survived, the scene that played out in front of you still left you disturbed.",
+    "before": "即便早知道热心和大狗未能生还，但眼前的景象还是让你毛骨悚然。",
+    "after": "即便早知道基恩和陶瑟未能生还，但眼前的景象还是让你毛骨悚然。"
+  },
+  {
+    "file": "scripts/day10.rpy",
+    "line": 1111,
+    "source": "Keen's eyes were gouged out, her limbs were torn off her body, and her clothes were stripped off her body and torn to shreds.",
+    "before": "热心的眼球被挖出，四肢被硬生生扯断，衣服也被剥下撕成碎片。",
+    "after": "基恩的眼球被挖出，四肢被硬生生扯断，衣服也被剥下撕成碎片。"
+  },
+  {
+    "file": "scripts/day10.rpy",
+    "line": 1123,
+    "source": "Towser's body was decapitated and barely recognizable. At least he found a quick end...",
+    "before": "大狗身首异处，几乎无法辨认，至少他走得痛快...",
+    "after": "陶瑟身首异处，几乎无法辨认，至少他走得痛快..."
+  },
+  {
+    "file": "scripts/day10.rpy",
+    "line": 2245,
+    "source": "I'm not exactly \\\"Keen\\\" on dying, if you get my saying...",
+    "before": "我并非\\\"热心\\\"去送死，你懂我意思吗...",
+    "after": "我可不想赶着去送死，你懂我的意思吧..."
+  },
+  {
+    "file": "scripts/day10.rpy",
+    "line": 2335,
+    "source": "Keen?!",
+    "before": "热心?!",
+    "after": "基恩？！"
+  },
+  {
+    "file": "scripts/day10.rpy",
+    "line": 3385,
+    "source": "You will recover from this, Keen, we will make sure of it.",
+    "before": "妳会好起来的，热心，我们保证。",
+    "after": "你会好起来的，基恩，我们保证。"
+  },
+  {
+    "file": "scripts/day10.rpy",
+    "line": 3445,
+    "source": "You will recover from this, Keen, we will make sure of it.",
+    "before": "妳会好起来的，热心，我们保证。",
+    "after": "你会好起来的，基恩，我们保证。"
+  },
+  {
+    "file": "scripts/day10.rpy",
+    "line": 3583,
+    "source": "Towser and Keen are dead... that's two casualties in one mission...{w=3.5}{nw}",
+    "before": "大狗和热心死了...一次任务折损两人...{w=3.5}{nw}",
+    "after": "陶瑟和基恩死了...一次任务折损两人...{w=3.5}{nw}"
+  },
+  {
+    "file": "scripts/day10.rpy",
+    "line": 3625,
+    "source": "Towser is dead... Keen is heavily wounded, but alive...{w=3.5}{nw}",
+    "before": "大狗死了...热心受了重伤，但还活着...{w=3.5}{nw}",
+    "after": "陶瑟死了...基恩受了重伤，但还活着...{w=3.5}{nw}"
+  },
+  {
+    "file": "scripts/day10.rpy",
+    "line": 3667,
+    "source": "Towser is dead, but they spared Keen...{w=3.5}{nw}",
+    "before": "大狗死了，但他们放过了热心...{w=3.5}{nw}",
+    "after": "陶瑟死了，但他们放过了基恩...{w=3.5}{nw}"
+  },
+  {
+    "file": "scripts/day10.rpy",
+    "line": 11535,
+    "source": "Pepper summed it up well. Fangs' objective to get the Hive to become a valuable partner succeeded, and Keen has been rescued. However, this also means that the hive girl is back under the mother's control, and that future prisoners of war are fed to cannibalistic monsters. This could be a source for future problems.",
+    "before": "胡椒的总结很精辟。獠牙成功实现与蜂巢结盟的目标，也救出了热心。然而，代价是那个蜂巢女孩重新落入了“母亲”的掌控。今后的战俘都将成为食人怪物的口粮，这恐怕会在未来埋下隐患。",
+    "after": "胡椒的总结很精辟。獠牙成功实现与蜂巢结盟的目标，也救出了基恩。然而，代价是那个蜂巢女孩重新落入了“母亲”的掌控。今后的战俘都将成为食人怪物的口粮，这恐怕会在未来埋下隐患。"
+  },
+  {
+    "file": "scripts/day10.rpy",
+    "line": 11539,
+    "source": "Fangs' objective to get the Hive to become a valuable partner failed, and the girl left the group. Keen has been rescued, however Towser died, and we gained no additional ally today.",
+    "before": "獠牙未能实现与蜂巢结盟的目标，那个女孩也离开了团队。虽然热心成功获救，但大狗不幸牺牲，而且今天我们也没有争取到新盟友。",
+    "after": "獠牙未能实现与蜂巢结盟的目标，那个女孩也离开了团队。虽然基恩成功获救，但陶瑟不幸牺牲，而且今天我们也没有争取到新盟友。"
+  },
+  {
+    "file": "scripts/day13.rpy",
+    "line": 5829,
+    "source": "So [persistent.mom], we're visiting the clothing store later, yes?",
+    "before": "所以，[persistent. mom]，我们晚些时候要去服装店，是吗?",
+    "after": "所以，[persistent.mom]，我们晚些时候要去服装店，是吗？"
+  },
+  {
+    "file": "scripts/day13.rpy",
+    "line": 8235,
+    "source": "Even so, [persistent.player_name] you should not throw around accusations. You were willing to send [S] into the Zone well before I asked you to give her an additional task.",
+    "before": "即便如此，[persistent. player_name]，你也不该随意指责。在我委托你给她额外的任务之前，你就已经打算让[S]进入「禁区」。",
+    "after": "即便如此，[persistent.player_name]，你也不该随意指责。在我委托你给她额外的任务之前，你就已经打算让[S]进入「禁区」。"
+  },
+  {
+    "file": "scripts/day13.rpy",
+    "line": 10557,
+    "source": "...as a {i}Queen{/i}...",
+    "before": "...得到些许爱呢...",
+    "after": "...作为一位{i}女王{/i}..."
+  },
+  {
+    "file": "scripts/day17.rpy",
+    "line": 1573,
+    "source": "After what happened to Keen... I don't regret that decision.",
+    "before": "自从热心那件事之后...我始终认为这个决定是正确的。",
+    "after": "自从基恩那件事之后...我始终认为这个决定是正确的。"
+  },
+  {
+    "file": "scripts/day18.rpy",
+    "line": 8965,
+    "source": "Emilia... change the bed... My husband and I will continue our day for now.",
+    "before": "艾米丽亚...换掉床单...我和我丈夫还有事要做。",
+    "after": "艾米莉亚...换掉床单...我和我丈夫还有事要做。"
+  },
+  {
+    "file": "scripts/day19.rpy",
+    "line": 1381,
+    "source": "Hm... I guess the house of [persistent.player_name!c] has the resources to afford the services of the best of servants.",
+    "before": "嗯...看来[persistent.player_name]家族确实家底雄厚，雇得起顶级的仆人。",
+    "after": "嗯...看来[persistent.player_name!c]家族确实家底雄厚，雇得起顶级的仆人。"
+  },
+  {
+    "file": "scripts/day20.rpy",
+    "line": 205,
+    "source": "They tell me you are the woman who slayed two of my boys...",
+    "before": "他们告诉我，妳就是那个杀了我两个孩子的女人...",
+    "after": "他们告诉我，你就是那个杀了我两个儿子的女人..."
+  },
+  {
+    "file": "scripts/day20.rpy",
+    "line": 343,
+    "source": "Right now, my boys are dealing with them.",
+    "before": "现在，我的孩子们正在教训他们。",
+    "after": "现在，我的手下正在教训他们。"
+  },
+  {
+    "file": "scripts/day20.rpy",
+    "line": 373,
+    "source": "My boys are not allowed to take my spoils, unless I give them permission.",
+    "before": "我的孩子们不准动我的战利品，除非我允许。",
+    "after": "我的手下不准动我的战利品，除非我允许。"
+  },
+  {
+    "file": "scripts/day20.rpy",
+    "line": 379,
+    "source": "I might even keep the other girl for my own pleasure instead of passing her around. It depends on you.",
+    "before": "我或许会把她也留下自己享用，而不是分给孩子们，这得看妳的表现。",
+    "after": "我或许会把她也留下自己享用，而不是分给手下们，这得看你的表现。"
+  },
+  {
+    "file": "scripts/day20.rpy",
+    "line": 13273,
+    "source": "I...",
+    "before": "I...",
+    "after": "我..."
+  },
+  {
+    "file": "scripts/day22.rpy",
+    "line": 7003,
+    "source": "{i}*gluck*{/i}",
+    "before": "{i}*深喉咕啾声*",
+    "after": "{i}*深喉咕啾声*{/i}"
+  },
+  {
+    "file": "scripts/day4.rpy",
+    "line": 5119,
+    "source": "{i}You and [W] agree that it is best to let everybody calm down before deciding on what to do about it.",
+    "before": "你和[W]决定，先让大家平复情绪后，再决定如何处理这件事。",
+    "after": "{i}你和[W]同意，最好先让大家冷静下来，再决定如何处理这件事。"
+  },
+  {
+    "file": "scripts/day5.rpy",
+    "line": 13615,
+    "source": "{color=#eaf50e}Do you want to see the following events from [S]'s point of view?{/color} \\n{size=-5}Hint: If enabled, you will be able to follow [S] on missions and control her actions. \\nDisabling this option will not show any events from [S]'s point of view and will have you miss out on story-relevant events.",
+    "before": "{color=#eaf50e}是否启用[S]的视角继续剧情?{/color}\\n\\n{size=-3}提示：启用后，你将能跟随[S]执行任务并控制她的行动。\\n禁用此选项将不会显示[S]视角的任何事件，并可能错过重要剧情。",
+    "after": "{color=#eaf50e}是否启用[S]的视角继续剧情？{/color}\\n\\n{size=-5}提示：启用后，你将能跟随[S]执行任务并控制她的行动。\\n禁用此选项将不会显示[S]视角的任何事件，并可能错过重要剧情。"
+  },
+  {
+    "file": "scripts/day8.rpy",
+    "line": 5473,
+    "source": "As for you, Towser... Stop staring, and maybe next time find yourself a hat, instead of a fancy mouth scarf. you are 70%% more likely to get a sunstroke this way.",
+    "before": "至于你，大狗...停止凝视我。下次建议你戴顶遮阳帽，而不是围着条花哨的面巾。你现在的装扮会使中暑风险增加70%%。",
+    "after": "至于你，陶瑟...别再盯着我看了。下次建议你戴顶遮阳帽，而不是围着条花哨的面巾。你现在的装扮会使中暑风险增加70%%。"
+  },
+  {
+    "file": "scripts/day8.rpy",
+    "line": 5767,
+    "source": "You shot the wrong target, [I].",
+    "before": "妳射错目标了，常青藤。",
+    "after": "你射错目标了，[I]。"
+  },
+  {
+    "file": "scripts/harem.rpy",
+    "line": 5233,
+    "source": "You're welcome, [persistent.dad]...",
+    "before": "不用客气...",
+    "after": "不用客气，[persistent.dad]..."
+  },
+  {
+    "file": "scripts/harem.rpy",
+    "line": 6573,
+    "source": "{i}*humming*{/i}",
+    "before": "*哼歌*",
+    "after": "{i}*哼歌*{/i}"
+  },
+  {
+    "file": "scripts/home.rpy",
+    "line": 19,
+    "source": "Hey, [W]. {w=1} {nw}",
+    "before": "嘿，[W]。",
+    "after": "嘿，[W]。{w=1}{nw}"
+  },
+  {
+    "file": "scripts/kitchen.rpy",
+    "line": 1344,
+    "source": "It was easy, [Z]. Simple recipe from simple ingredients.",
+    "before": "很容易的，[persistent.player_name]。做法简单，材料也简单。",
+    "after": "很容易的，[Z]。做法简单，材料也简单。"
+  },
+  {
+    "file": "scripts/quests.rpy",
+    "line": 19,
+    "source": "Till death do us part",
+    "before": "Till death do us part",
+    "after": "至死不渝"
+  },
+  {
+    "file": "scripts/quests.rpy",
+    "line": 47,
+    "source": "Friends in low places",
+    "before": "Friends in low places",
+    "after": "底层之交"
+  },
+  {
+    "file": "scripts/quests.rpy",
+    "line": 91,
+    "source": "Pride and prejudice",
+    "before": "Pride and prejudice",
+    "after": "傲慢与偏见"
+  },
+  {
+    "file": "scripts/quests.rpy",
+    "line": 127,
+    "source": "We are different",
+    "before": "We are different",
+    "after": "我们不一样"
+  },
+  {
+    "file": "scripts/quests.rpy",
+    "line": 163,
+    "source": "Extension of politics",
+    "before": "Extension of politics",
+    "after": "政治的延伸"
+  },
+  {
+    "file": "scripts/quests.rpy",
+    "line": 175,
+    "source": "The Nordling",
+    "before": "The Nordling",
+    "after": "北境来客"
+  },
+  {
+    "file": "scripts/quests.rpy",
+    "line": 211,
+    "source": "Broken",
+    "before": "Broken",
+    "after": "破碎"
+  },
+  {
+    "file": "scripts/quests.rpy",
+    "line": 259,
+    "source": "Old souls",
+    "before": "Old souls",
+    "after": "旧日灵魂"
+  },
+  {
+    "file": "scripts/quests.rpy",
+    "line": 275,
+    "source": "Courting the Crown",
+    "before": "Courting the Crown",
+    "after": "向王冠求爱"
+  },
+  {
+    "file": "scripts/quests.rpy",
+    "line": 303,
+    "source": "Freedom or duty",
+    "before": "Freedom or duty",
+    "after": "自由还是责任"
+  },
+  {
+    "file": "scripts/quests.rpy",
+    "line": 399,
+    "source": "All in the family",
+    "before": "All in the family",
+    "after": "家族之内"
+  },
+  {
+    "file": "scripts/quests.rpy",
+    "line": 435,
+    "source": "Will curiosity kill the Kat?",
+    "before": "Will curiosity kill the Kat?",
+    "after": "好奇心会害死卡特吗？"
+  },
+  {
+    "file": "scripts/quests.rpy",
+    "line": 491,
+    "source": "Center of attention",
+    "before": "Center of attention",
+    "after": "众人焦点"
+  },
+  {
+    "file": "scripts/quests.rpy",
+    "line": 507,
+    "source": "Her majesty",
+    "before": "Her majesty",
+    "after": "女王陛下"
+  },
+  {
+    "file": "scripts/quests.rpy",
+    "line": 583,
+    "source": "History or heresy",
+    "before": "History or heresy",
+    "after": "历史还是异端"
+  },
+  {
+    "file": "scripts/screens.rpy",
+    "line": 331,
+    "source": "Page Up",
+    "before": "Page Up",
+    "after": "Page Up 键"
+  },
+  {
+    "file": "scripts/screens.rpy",
+    "line": 339,
+    "source": "Page Down",
+    "before": "Page Down",
+    "after": "Page Down 键"
+  }
+]

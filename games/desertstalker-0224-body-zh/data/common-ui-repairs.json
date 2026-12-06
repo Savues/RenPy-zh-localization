@@ -1,0 +1,1521 @@
+[
+  {
+    "file": "common.rpy",
+    "line": 11,
+    "source": "Clipboard voicing enabled. ",
+    "before": "Clipboard voicing enabled. ",
+    "after": "剪贴板朗读已启用。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 19,
+    "source": "bar",
+    "before": "bar",
+    "after": "栏"
+  },
+  {
+    "file": "common.rpy",
+    "line": 23,
+    "source": "selected",
+    "before": "selected",
+    "after": "选定"
+  },
+  {
+    "file": "common.rpy",
+    "line": 27,
+    "source": "viewport",
+    "before": "viewport",
+    "after": "视口"
+  },
+  {
+    "file": "common.rpy",
+    "line": 31,
+    "source": "horizontal scroll",
+    "before": "horizontal scroll",
+    "after": "水平滚动"
+  },
+  {
+    "file": "common.rpy",
+    "line": 35,
+    "source": "vertical scroll",
+    "before": "vertical scroll",
+    "after": "垂直滚动"
+  },
+  {
+    "file": "common.rpy",
+    "line": 39,
+    "source": "activate",
+    "before": "activate",
+    "after": "激活"
+  },
+  {
+    "file": "common.rpy",
+    "line": 43,
+    "source": "deactivate",
+    "before": "deactivate",
+    "after": "停用"
+  },
+  {
+    "file": "common.rpy",
+    "line": 47,
+    "source": "increase",
+    "before": "increase",
+    "after": "增加"
+  },
+  {
+    "file": "common.rpy",
+    "line": 51,
+    "source": "decrease",
+    "before": "decrease",
+    "after": "减少"
+  },
+  {
+    "file": "common.rpy",
+    "line": 55,
+    "source": "Accessibility Menu. Use up and down arrows to navigate, and enter to activate buttons and bars.",
+    "before": "Accessibility Menu. Use up and down arrows to navigate, and enter to activate buttons and bars.",
+    "after": "辅助功能菜单。使用向上和向下箭头进行导航，并使用 Enter 激活按钮和栏"
+  },
+  {
+    "file": "common.rpy",
+    "line": 59,
+    "source": "Font Override",
+    "before": "Font Override",
+    "after": "字体覆盖"
+  },
+  {
+    "file": "common.rpy",
+    "line": 63,
+    "source": "Default",
+    "before": "Default",
+    "after": "默认"
+  },
+  {
+    "file": "common.rpy",
+    "line": 75,
+    "source": "Text Size Scaling",
+    "before": "Text Size Scaling",
+    "after": "字号缩放"
+  },
+  {
+    "file": "common.rpy",
+    "line": 79,
+    "source": "Reset",
+    "before": "Reset",
+    "after": "重置"
+  },
+  {
+    "file": "common.rpy",
+    "line": 83,
+    "source": "Line Spacing Scaling",
+    "before": "Line Spacing Scaling",
+    "after": "行距缩放"
+  },
+  {
+    "file": "common.rpy",
+    "line": 87,
+    "source": "High Contrast Text",
+    "before": "High Contrast Text",
+    "after": "高对比度文本"
+  },
+  {
+    "file": "common.rpy",
+    "line": 91,
+    "source": "Enable",
+    "before": "Enable",
+    "after": "启用"
+  },
+  {
+    "file": "common.rpy",
+    "line": 95,
+    "source": "Self-Voicing",
+    "before": "Self-Voicing",
+    "after": "机器朗读"
+  },
+  {
+    "file": "common.rpy",
+    "line": 99,
+    "source": "Self-voicing support is limited when using a touch screen.",
+    "before": "Self-voicing support is limited when using a touch screen.",
+    "after": "使用触摸屏时，机器朗读支持有限。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 103,
+    "source": "Off",
+    "before": "Off",
+    "after": "关闭"
+  },
+  {
+    "file": "common.rpy",
+    "line": 107,
+    "source": "Text-to-speech",
+    "before": "Text-to-speech",
+    "after": "语音合成"
+  },
+  {
+    "file": "common.rpy",
+    "line": 111,
+    "source": "Clipboard",
+    "before": "Clipboard",
+    "after": "剪贴板"
+  },
+  {
+    "file": "common.rpy",
+    "line": 115,
+    "source": "Debug",
+    "before": "Debug",
+    "after": "调试"
+  },
+  {
+    "file": "common.rpy",
+    "line": 123,
+    "source": "Self-Voicing Volume Drop",
+    "before": "Self-Voicing Volume Drop",
+    "after": "机器朗读音量降低"
+  },
+  {
+    "file": "common.rpy",
+    "line": 127,
+    "source": "The options on this menu are intended to improve accessibility. They may not work with all games, and some combinations of options may render the game unplayable. This is not an issue with the game or engine. For the best results when changing fonts, try to keep the text size the same as it originally was.",
+    "before": "The options on this menu are intended to improve accessibility. They may not work with all games, and some combinations of options may render the game unplayable. This is not an issue with the game or engine. For the best results when changing fonts, try to keep the text size the same as it originally was.",
+    "after": "此菜单上的选项旨在改善无障碍文本可读性。这些选项可能不适用于所有游戏，某些选项的组合甚至会导致游戏无法游玩。这不是游戏或引擎的问题。为了在更改字体时获得最佳效果，请尽量保持文字大小与原本相同。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 355,
+    "source": "The interactive director is not enabled here.",
+    "before": "The interactive director is not enabled here.",
+    "after": "交互式编导器未能在此处启动。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 371,
+    "source": "(statement)",
+    "before": "(statement)",
+    "after": "（语句）"
+  },
+  {
+    "file": "common.rpy",
+    "line": 375,
+    "source": "(tag)",
+    "before": "(tag)",
+    "after": "（标签）"
+  },
+  {
+    "file": "common.rpy",
+    "line": 379,
+    "source": "(attributes)",
+    "before": "(attributes)",
+    "after": "（属性）"
+  },
+  {
+    "file": "common.rpy",
+    "line": 383,
+    "source": "(transform)",
+    "before": "(transform)",
+    "after": "（变换）"
+  },
+  {
+    "file": "common.rpy",
+    "line": 387,
+    "source": "(transition)",
+    "before": "(transition)",
+    "after": "（转场）"
+  },
+  {
+    "file": "common.rpy",
+    "line": 391,
+    "source": "(channel)",
+    "before": "(channel)",
+    "after": "（轨道）"
+  },
+  {
+    "file": "common.rpy",
+    "line": 395,
+    "source": "(filename)",
+    "before": "(filename)",
+    "after": "（文件名）"
+  },
+  {
+    "file": "common.rpy",
+    "line": 399,
+    "source": "Change",
+    "before": "Change",
+    "after": "更改"
+  },
+  {
+    "file": "common.rpy",
+    "line": 403,
+    "source": "Add",
+    "before": "Add",
+    "after": "添加"
+  },
+  {
+    "file": "common.rpy",
+    "line": 411,
+    "source": "Remove",
+    "before": "Remove",
+    "after": "移除"
+  },
+  {
+    "file": "common.rpy",
+    "line": 415,
+    "source": "Statement:",
+    "before": "Statement:",
+    "after": "语句："
+  },
+  {
+    "file": "common.rpy",
+    "line": 419,
+    "source": "Tag:",
+    "before": "Tag:",
+    "after": "标签："
+  },
+  {
+    "file": "common.rpy",
+    "line": 423,
+    "source": "Attributes:",
+    "before": "Attributes:",
+    "after": "属性："
+  },
+  {
+    "file": "common.rpy",
+    "line": 427,
+    "source": "Click to toggle attribute, right click to toggle negative attribute.",
+    "before": "Click to toggle attribute, right click to toggle negative attribute.",
+    "after": "点击切换属性，右键点击切换反面属性。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 431,
+    "source": "Transforms:",
+    "before": "Transforms:",
+    "after": "变换："
+  },
+  {
+    "file": "common.rpy",
+    "line": 435,
+    "source": "Click to set transform, right click to add to transform list.",
+    "before": "Click to set transform, right click to add to transform list.",
+    "after": "点击设置变换，右键点击添加到变换列表。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 439,
+    "source": "Customize director.transforms to add more transforms.",
+    "before": "Customize director.transforms to add more transforms.",
+    "after": "自定义 director.transforms 以添加更多变换"
+  },
+  {
+    "file": "common.rpy",
+    "line": 443,
+    "source": "Behind:",
+    "before": "Behind:",
+    "after": "置后于："
+  },
+  {
+    "file": "common.rpy",
+    "line": 447,
+    "source": "Click to set, right click to add to behind list.",
+    "before": "Click to set, right click to add to behind list.",
+    "after": "点击设置，右键点击添加到置后（behind）列表。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 451,
+    "source": "Transition:",
+    "before": "Transition:",
+    "after": "转场："
+  },
+  {
+    "file": "common.rpy",
+    "line": 455,
+    "source": "Click to set.",
+    "before": "Click to set.",
+    "after": "点击设置"
+  },
+  {
+    "file": "common.rpy",
+    "line": 459,
+    "source": "Customize director.transitions to add more transitions.",
+    "before": "Customize director.transitions to add more transitions.",
+    "after": "自定义 director.transitions 以添加更多过渡。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 463,
+    "source": "Channel:",
+    "before": "Channel:",
+    "after": "轨道："
+  },
+  {
+    "file": "common.rpy",
+    "line": 467,
+    "source": "Customize director.audio_channels to add more channels.",
+    "before": "Customize director.audio_channels to add more channels.",
+    "after": "自定义 director.audio_channels 以添加更多音频频道。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 471,
+    "source": "Audio Filename:",
+    "before": "Audio Filename:",
+    "after": "音频文件："
+  },
+  {
+    "file": "common.rpy",
+    "line": 543,
+    "source": "display",
+    "before": "display",
+    "after": "显示"
+  },
+  {
+    "file": "common.rpy",
+    "line": 547,
+    "source": "transitions",
+    "before": "transitions",
+    "after": "过渡"
+  },
+  {
+    "file": "common.rpy",
+    "line": 551,
+    "source": "skip transitions",
+    "before": "skip transitions",
+    "after": "跳过过渡"
+  },
+  {
+    "file": "common.rpy",
+    "line": 555,
+    "source": "video sprites",
+    "before": "video sprites",
+    "after": "视频精灵"
+  },
+  {
+    "file": "common.rpy",
+    "line": 559,
+    "source": "show empty window",
+    "before": "show empty window",
+    "after": "显示空窗口"
+  },
+  {
+    "file": "common.rpy",
+    "line": 563,
+    "source": "text speed",
+    "before": "text speed",
+    "after": "文本速度"
+  },
+  {
+    "file": "common.rpy",
+    "line": 567,
+    "source": "joystick",
+    "before": "joystick",
+    "after": "手柄"
+  },
+  {
+    "file": "common.rpy",
+    "line": 571,
+    "source": "joystick...",
+    "before": "joystick...",
+    "after": "手柄..."
+  },
+  {
+    "file": "common.rpy",
+    "line": 575,
+    "source": "skip",
+    "before": "skip",
+    "after": "跳过"
+  },
+  {
+    "file": "common.rpy",
+    "line": 579,
+    "source": "skip unseen [text]",
+    "before": "skip unseen [text]",
+    "after": "跳过没见过的 [text]"
+  },
+  {
+    "file": "common.rpy",
+    "line": 583,
+    "source": "skip unseen text",
+    "before": "skip unseen text",
+    "after": "跳过没见过的文本"
+  },
+  {
+    "file": "common.rpy",
+    "line": 587,
+    "source": "begin skipping",
+    "before": "begin skipping",
+    "after": "开头快进"
+  },
+  {
+    "file": "common.rpy",
+    "line": 591,
+    "source": "after choices",
+    "before": "after choices",
+    "after": "选项后"
+  },
+  {
+    "file": "common.rpy",
+    "line": 595,
+    "source": "skip after choices",
+    "before": "skip after choices",
+    "after": "选项后快进"
+  },
+  {
+    "file": "common.rpy",
+    "line": 599,
+    "source": "auto-forward time",
+    "before": "auto-forward time",
+    "after": "自动推进时间"
+  },
+  {
+    "file": "common.rpy",
+    "line": 603,
+    "source": "auto-forward",
+    "before": "auto-forward",
+    "after": "自动推进"
+  },
+  {
+    "file": "common.rpy",
+    "line": 611,
+    "source": "auto-forward after click",
+    "before": "auto-forward after click",
+    "after": "单击后自动推进"
+  },
+  {
+    "file": "common.rpy",
+    "line": 615,
+    "source": "automatic move",
+    "before": "automatic move",
+    "after": "自动移动"
+  },
+  {
+    "file": "common.rpy",
+    "line": 619,
+    "source": "wait for voice",
+    "before": "wait for voice",
+    "after": "等待朗读"
+  },
+  {
+    "file": "common.rpy",
+    "line": 623,
+    "source": "voice sustain",
+    "before": "voice sustain",
+    "after": "维持朗读"
+  },
+  {
+    "file": "common.rpy",
+    "line": 627,
+    "source": "self voicing",
+    "before": "self voicing",
+    "after": "机器朗读"
+  },
+  {
+    "file": "common.rpy",
+    "line": 631,
+    "source": "self voicing enable",
+    "before": "self voicing enable",
+    "after": "机器朗读已启用"
+  },
+  {
+    "file": "common.rpy",
+    "line": 635,
+    "source": "self voicing disable",
+    "before": "self voicing disable",
+    "after": "机器朗读已禁用"
+  },
+  {
+    "file": "common.rpy",
+    "line": 639,
+    "source": "self voicing volume drop",
+    "before": "self voicing volume drop",
+    "after": "机器朗读音量减小"
+  },
+  {
+    "file": "common.rpy",
+    "line": 643,
+    "source": "clipboard voicing",
+    "before": "clipboard voicing",
+    "after": "剪贴板朗读"
+  },
+  {
+    "file": "common.rpy",
+    "line": 647,
+    "source": "clipboard voicing enable",
+    "before": "clipboard voicing enable",
+    "after": "剪贴板朗读已启用"
+  },
+  {
+    "file": "common.rpy",
+    "line": 651,
+    "source": "clipboard voicing disable",
+    "before": "clipboard voicing disable",
+    "after": "剪贴板朗读已禁用"
+  },
+  {
+    "file": "common.rpy",
+    "line": 655,
+    "source": "debug voicing",
+    "before": "debug voicing",
+    "after": "调试朗读"
+  },
+  {
+    "file": "common.rpy",
+    "line": 659,
+    "source": "debug voicing enable",
+    "before": "debug voicing enable",
+    "after": "调试朗读已启用"
+  },
+  {
+    "file": "common.rpy",
+    "line": 663,
+    "source": "debug voicing disable",
+    "before": "debug voicing disable",
+    "after": "调试朗读已禁用"
+  },
+  {
+    "file": "common.rpy",
+    "line": 667,
+    "source": "emphasize audio",
+    "before": "emphasize audio",
+    "after": "强调音频"
+  },
+  {
+    "file": "common.rpy",
+    "line": 671,
+    "source": "rollback side",
+    "before": "rollback side",
+    "after": "回滚侧"
+  },
+  {
+    "file": "common.rpy",
+    "line": 675,
+    "source": "gl powersave",
+    "before": "gl powersave",
+    "after": "gl 省电"
+  },
+  {
+    "file": "common.rpy",
+    "line": 679,
+    "source": "gl framerate",
+    "before": "gl framerate",
+    "after": "gl 帧率"
+  },
+  {
+    "file": "common.rpy",
+    "line": 683,
+    "source": "gl tearing",
+    "before": "gl tearing",
+    "after": "gl 撕裂"
+  },
+  {
+    "file": "common.rpy",
+    "line": 687,
+    "source": "font transform",
+    "before": "font transform",
+    "after": "字体变换"
+  },
+  {
+    "file": "common.rpy",
+    "line": 691,
+    "source": "font size",
+    "before": "font size",
+    "after": "字体大小"
+  },
+  {
+    "file": "common.rpy",
+    "line": 695,
+    "source": "font line spacing",
+    "before": "font line spacing",
+    "after": "字体间距"
+  },
+  {
+    "file": "common.rpy",
+    "line": 699,
+    "source": "system cursor",
+    "before": "system cursor",
+    "after": "系统光标"
+  },
+  {
+    "file": "common.rpy",
+    "line": 703,
+    "source": "renderer menu",
+    "before": "renderer menu",
+    "after": "渲染器菜单"
+  },
+  {
+    "file": "common.rpy",
+    "line": 707,
+    "source": "accessibility menu",
+    "before": "accessibility menu",
+    "after": "辅助功能菜单"
+  },
+  {
+    "file": "common.rpy",
+    "line": 711,
+    "source": "high contrast text",
+    "before": "high contrast text",
+    "after": "高对比度文本"
+  },
+  {
+    "file": "common.rpy",
+    "line": 715,
+    "source": "audio when minimized",
+    "before": "audio when minimized",
+    "after": "最小化时的音频"
+  },
+  {
+    "file": "common.rpy",
+    "line": 719,
+    "source": "audio when unfocused",
+    "before": "audio when unfocused",
+    "after": "未聚焦时的音频"
+  },
+  {
+    "file": "common.rpy",
+    "line": 723,
+    "source": "web cache preload",
+    "before": "web cache preload",
+    "after": "网络缓存预加载"
+  },
+  {
+    "file": "common.rpy",
+    "line": 727,
+    "source": "voice after game menu",
+    "before": "voice after game menu",
+    "after": "游戏菜单后语音"
+  },
+  {
+    "file": "common.rpy",
+    "line": 731,
+    "source": "restore window position",
+    "before": "restore window position",
+    "after": "恢复窗口位置"
+  },
+  {
+    "file": "common.rpy",
+    "line": 735,
+    "source": "reset",
+    "before": "reset",
+    "after": "重置"
+  },
+  {
+    "file": "common.rpy",
+    "line": 739,
+    "source": "main volume",
+    "before": "main volume",
+    "after": "主要音量"
+  },
+  {
+    "file": "common.rpy",
+    "line": 743,
+    "source": "music volume",
+    "before": "music volume",
+    "after": "音乐音量"
+  },
+  {
+    "file": "common.rpy",
+    "line": 747,
+    "source": "sound volume",
+    "before": "sound volume",
+    "after": "声音音量"
+  },
+  {
+    "file": "common.rpy",
+    "line": 751,
+    "source": "voice volume",
+    "before": "voice volume",
+    "after": "语音音量"
+  },
+  {
+    "file": "common.rpy",
+    "line": 755,
+    "source": "mute main",
+    "before": "mute main",
+    "after": "静音主要"
+  },
+  {
+    "file": "common.rpy",
+    "line": 759,
+    "source": "mute music",
+    "before": "mute music",
+    "after": "静音音乐"
+  },
+  {
+    "file": "common.rpy",
+    "line": 763,
+    "source": "mute sound",
+    "before": "mute sound",
+    "after": "静音声音"
+  },
+  {
+    "file": "common.rpy",
+    "line": 767,
+    "source": "mute voice",
+    "before": "mute voice",
+    "after": "静音语音"
+  },
+  {
+    "file": "common.rpy",
+    "line": 771,
+    "source": "mute all",
+    "before": "mute all",
+    "after": "静音全部"
+  },
+  {
+    "file": "common.rpy",
+    "line": 775,
+    "source": "Clipboard voicing enabled. Press 'shift+C' to disable.",
+    "before": "Clipboard voicing enabled. Press 'shift+C' to disable.",
+    "after": "剪贴板朗读已启用。按 Shift+C 来禁用。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 779,
+    "source": "Self-voicing would say \\\"[renpy.display.tts.last]\\\". Press 'alt+shift+V' to disable.",
+    "before": "Self-voicing would say \\\"[renpy.display.tts.last]\\\". Press 'alt+shift+V' to disable.",
+    "after": "机器朗读会朗读“[renpy.display.tts.last]”。按 Alt+Shift+V 来禁用。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 787,
+    "source": "Speech Bubble Editor",
+    "before": "Speech Bubble Editor",
+    "after": "对话气泡编辑器"
+  },
+  {
+    "file": "common.rpy",
+    "line": 791,
+    "source": "(hide)",
+    "before": "(hide)",
+    "after": "(隐藏)"
+  },
+  {
+    "file": "common.rpy",
+    "line": 795,
+    "source": "(clear retained bubbles)",
+    "before": "(clear retained bubbles)",
+    "after": "(清除保留的气泡)"
+  },
+  {
+    "file": "common.rpy",
+    "line": 799,
+    "source": "Sync downloaded.",
+    "before": "Sync downloaded.",
+    "after": "同步下载完成。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 803,
+    "source": "Could not connect to the Ren'Py Sync server.",
+    "before": "Could not connect to the Ren'Py Sync server.",
+    "after": "无法连接到 Ren'Py 同步服务器。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 807,
+    "source": "The Ren'Py Sync server timed out.",
+    "before": "The Ren'Py Sync server timed out.",
+    "after": "Ren'Py 同步服务器已超时。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 811,
+    "source": "An unknown error occurred while connecting to the Ren'Py Sync server.",
+    "before": "An unknown error occurred while connecting to the Ren'Py Sync server.",
+    "after": "在连接到 Ren'Py 同步服务器时发生了未知错误。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 815,
+    "source": "The Ren'Py Sync server does not have a copy of this sync. The sync ID may be invalid, or it may have timed out.",
+    "before": "The Ren'Py Sync server does not have a copy of this sync. The sync ID may be invalid, or it may have timed out.",
+    "after": "Ren'Py 同步服务器没有该同步副本。同步 ID 可能无效，或者可能已经超时。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 827,
+    "source": "The sync could not be decrypted.",
+    "before": "The sync could not be decrypted.",
+    "after": "无法解密该同步。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 835,
+    "source": "The sync contains a file with an invalid name.",
+    "before": "The sync contains a file with an invalid name.",
+    "after": "该同步包含一个文件，其文件名无效。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 839,
+    "source": "This will upload your saves to the {a=https://sync.renpy.org}Ren'Py Sync Server{/a}.\\nDo you want to continue?",
+    "before": "这会将您的存档上传至{a=https://sync.renpy.org}Ren'Py的同步服务器{/a}。\\n您确定吗?",
+    "after": "这会将您的存档上传至{a=https://sync.renpy.org}Ren'Py的同步服务器{/a}。\\n您确定吗？"
+  },
+  {
+    "file": "common.rpy",
+    "line": 863,
+    "source": "The Sync ID is:",
+    "before": "The Sync ID is:",
+    "after": "同步 ID 是："
+  },
+  {
+    "file": "common.rpy",
+    "line": 867,
+    "source": "You can use this ID to download your save on another device.\\nThis sync will expire in an hour.\\nRen'Py Sync is supported by {a=https://www.renpy.org/sponsors.html}Ren'Py's Sponsors{/a}.",
+    "before": "You can use this ID to download your save on another device.\\nThis sync will expire in an hour.\\nRen'Py Sync is supported by {a=https://www.renpy.org/sponsors.html}Ren'Py's Sponsors{/a}.",
+    "after": "你可以使用此 ID 在另一设备上下载您的存档。\\n此同步将在一小时后失效。\\nRen'Py 同步由{a=https://www.renpy.org/sponsors.html}Ren'Py 赞助者{/a}赞助。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 879,
+    "source": "Translation identifier: [identifier]",
+    "before": "Translation identifier: [identifier]",
+    "after": "翻译标识：[identifier]"
+  },
+  {
+    "file": "common.rpy",
+    "line": 883,
+    "source": " translates [tl.filename]:[tl.linenumber]",
+    "before": " translates [tl.filename]:[tl.linenumber]",
+    "after": " 对应 [tl.filename]:[tl.linenumber]"
+  },
+  {
+    "file": "common.rpy",
+    "line": 887,
+    "source": "\\n{color=#fff}Copied to clipboard.{/color}",
+    "before": "\\n{color=#fff}Copied to clipboard.{/color}",
+    "after": "\\n{color=#fff}已复制到剪贴板。{/color}"
+  },
+  {
+    "file": "common.rpy",
+    "line": 891,
+    "source": "Contacting App Store\\nPlease Wait...",
+    "before": "Contacting App Store\\nPlease Wait...",
+    "after": "正在连接 App Store\\n请稍后..."
+  },
+  {
+    "file": "common.rpy",
+    "line": 895,
+    "source": "No update methods found.",
+    "before": "No update methods found.",
+    "after": "未找到更新方法"
+  },
+  {
+    "file": "common.rpy",
+    "line": 899,
+    "source": "Could not download file list: ",
+    "before": "Could not download file list: ",
+    "after": "无法下载文件列表："
+  },
+  {
+    "file": "common.rpy",
+    "line": 903,
+    "source": "File list digest does not match.",
+    "before": "File list digest does not match.",
+    "after": "文件列表摘要不匹配"
+  },
+  {
+    "file": "common.rpy",
+    "line": 907,
+    "source": "An error is being simulated.",
+    "before": "An error is being simulated.",
+    "after": "正在模拟一个错误。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 911,
+    "source": "Either this project does not support updating, or the update status file was deleted.",
+    "before": "Either this project does not support updating, or the update status file was deleted.",
+    "after": "此项目不支持更新，或者是更新状态文件已被删除。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 915,
+    "source": "This account does not have permission to perform an update.",
+    "before": "This account does not have permission to perform an update.",
+    "after": "此帐号没有执行更新的权限。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 919,
+    "source": "This account does not have permission to write the update log.",
+    "before": "This account does not have permission to write the update log.",
+    "after": "此帐号没有写入更新日志的权限。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 923,
+    "source": "Could not verify update signature.",
+    "before": "Could not verify update signature.",
+    "after": "无法验证更新签名。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 927,
+    "source": "The update file was not downloaded.",
+    "before": "The update file was not downloaded.",
+    "after": "更新文件未能下载。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 931,
+    "source": "The update file does not have the correct digest - it may have been corrupted.",
+    "before": "The update file does not have the correct digest - it may have been corrupted.",
+    "after": "更新文件校验失败。文件可能已损坏。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 935,
+    "source": "While unpacking {}, unknown type {}.",
+    "before": "While unpacking {}, unknown type {}.",
+    "after": "解压 {} 时出现错误，文件类型 {} 无法解压。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 939,
+    "source": "Updater",
+    "before": "Updater",
+    "after": "更新程序"
+  },
+  {
+    "file": "common.rpy",
+    "line": 943,
+    "source": "An error has occured:",
+    "before": "An error has occured:",
+    "after": "发生错误："
+  },
+  {
+    "file": "common.rpy",
+    "line": 947,
+    "source": "Checking for updates.",
+    "before": "Checking for updates.",
+    "after": "正在检查更新。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 951,
+    "source": "This program is up to date.",
+    "before": "This program is up to date.",
+    "after": "此程序已是最新版本。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 955,
+    "source": "[u.version] is available. Do you want to install it?",
+    "before": "[u.version] is available. Do you want to install it?",
+    "after": "[u.version] 现已可用。您希望现在安装吗？"
+  },
+  {
+    "file": "common.rpy",
+    "line": 959,
+    "source": "Preparing to download the updates.",
+    "before": "Preparing to download the updates.",
+    "after": "正在准备下载更新。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 963,
+    "source": "Downloading the updates.",
+    "before": "Downloading the updates.",
+    "after": "正在下载更新。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 967,
+    "source": "Unpacking the updates.",
+    "before": "Unpacking the updates.",
+    "after": "正在解压更新。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 971,
+    "source": "Finishing up.",
+    "before": "Finishing up.",
+    "after": "正在收尾。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 975,
+    "source": "The updates have been installed. The program will restart.",
+    "before": "The updates have been installed. The program will restart.",
+    "after": "此更新已安装。程序将重新启动。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 979,
+    "source": "The updates have been installed.",
+    "before": "The updates have been installed.",
+    "after": "更新已安装。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 983,
+    "source": "The updates were cancelled.",
+    "before": "The updates were cancelled.",
+    "after": "更新已取消。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 987,
+    "source": "Proceed",
+    "before": "Proceed",
+    "after": "继续"
+  },
+  {
+    "file": "common.rpy",
+    "line": 991,
+    "source": "Preparing to download the game data.",
+    "before": "Preparing to download the game data.",
+    "after": "准备下载游戏数据"
+  },
+  {
+    "file": "common.rpy",
+    "line": 995,
+    "source": "Downloading the game data.",
+    "before": "Downloading the game data.",
+    "after": "下载游戏数据"
+  },
+  {
+    "file": "common.rpy",
+    "line": 999,
+    "source": "The game data has been downloaded.",
+    "before": "The game data has been downloaded.",
+    "after": "游戏数据已下载"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1003,
+    "source": "An error occured when trying to download game data:",
+    "before": "An error occured when trying to download game data:",
+    "after": "尝试下载游戏数据时发生错误："
+  },
+  {
+    "file": "common.rpy",
+    "line": 1007,
+    "source": "This game cannot be run until the game data has been downloaded.",
+    "before": "This game cannot be run until the game data has been downloaded.",
+    "after": "在游戏数据下载完毕之前，该游戏无法运行"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1011,
+    "source": "Retry",
+    "before": "Retry",
+    "after": "重试"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1015,
+    "source": "Image [index] of [count] locked.",
+    "before": "Image [index] of [count] locked.",
+    "after": "图片 [count] / [index] 尚未解锁。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1019,
+    "source": "prev",
+    "before": "prev",
+    "after": "上一页"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1023,
+    "source": "next",
+    "before": "next",
+    "after": "下一页"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1027,
+    "source": "slideshow",
+    "before": "slideshow",
+    "after": "幻灯片"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1031,
+    "source": "return",
+    "before": "return",
+    "after": "返回"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1035,
+    "source": "Renderer",
+    "before": "Renderer",
+    "after": "渲染器"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1039,
+    "source": "Automatically Choose",
+    "before": "Automatically Choose",
+    "after": "自动选择"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1043,
+    "source": "Force GL Renderer",
+    "before": "Force GL Renderer",
+    "after": "强制使用 GL 渲染器"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1047,
+    "source": "Force ANGLE Renderer",
+    "before": "Force ANGLE Renderer",
+    "after": "强制使用 ANGLE 渲染器"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1051,
+    "source": "Force GLES Renderer",
+    "before": "Force GLES Renderer",
+    "after": "强制使用 GLES 渲染器"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1055,
+    "source": "Force GL2 Renderer",
+    "before": "Force GL2 Renderer",
+    "after": "强制使用 GL2 渲染器"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1059,
+    "source": "Force ANGLE2 Renderer",
+    "before": "Force ANGLE2 Renderer",
+    "after": "强制使用 ANGLE2 渲染器"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1063,
+    "source": "Force GLES2 Renderer",
+    "before": "Force GLES2 Renderer",
+    "after": "强制使用 GLES2 渲染器"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1067,
+    "source": "Enable (No Blocklist)",
+    "before": "Enable (No Blocklist)",
+    "after": "启用（不应用黑名单）"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1071,
+    "source": "Powersave",
+    "before": "Powersave",
+    "after": "节能模式"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1075,
+    "source": "Framerate",
+    "before": "Framerate",
+    "after": "帧率"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1079,
+    "source": "Screen",
+    "before": "Screen",
+    "after": "屏幕"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1091,
+    "source": "Tearing",
+    "before": "Tearing",
+    "after": "画面撕裂"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1095,
+    "source": "Changes will take effect the next time this program is run.",
+    "before": "Changes will take effect the next time this program is run.",
+    "after": "更改将在下次启动本程序时生效。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1099,
+    "source": "Performance Warning",
+    "before": "Performance Warning",
+    "after": "性能警告"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1103,
+    "source": "This computer is using software rendering.",
+    "before": "This computer is using software rendering.",
+    "after": "此电脑正在使用软件渲染。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1107,
+    "source": "This game requires use of GL2 that can't be initialised.",
+    "before": "This game requires use of GL2 that can't be initialised.",
+    "after": "本游戏需要 GL2，但无法初始化。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1111,
+    "source": "This computer has a problem displaying graphics: [problem].",
+    "before": "This computer has a problem displaying graphics: [problem].",
+    "after": "此电脑的图形显示出现问题：[problem]。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1115,
+    "source": "Its graphics drivers may be out of date or not operating correctly. This can lead to slow or incorrect graphics display.",
+    "before": "Its graphics drivers may be out of date or not operating correctly. This can lead to slow or incorrect graphics display.",
+    "after": "其显卡驱动可能已过期或工作不正常，这可能导致图形显示缓慢或错误。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1119,
+    "source": "The {a=edit:1:log.txt}log.txt{/a} file may contain information to help you determine what is wrong with your computer.",
+    "before": "The {a=edit:1:log.txt}log.txt{/a} file may contain information to help you determine what is wrong with your computer.",
+    "after": "{a=edit:1:log.txt}log.txt{/a} 文件中可能包含有助于判断电脑问题的信息。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1123,
+    "source": "More details on how to fix this can be found in the {a=[url]}documentation{/a}.",
+    "before": "More details on how to fix this can be found in the {a=[url]}documentation{/a}.",
+    "after": "更多修复方法的详细信息，请参阅{a=[url]}文档{/a}。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1127,
+    "source": "Continue, Show this warning again",
+    "before": "Continue, Show this warning again",
+    "after": "继续，并再次显示此警告"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1131,
+    "source": "Continue, Don't show warning again",
+    "before": "Continue, Don't show warning again",
+    "after": "继续，不再显示此警告"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1135,
+    "source": "Change render options",
+    "before": "Change render options",
+    "after": "更改渲染选项"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1139,
+    "source": "Select Gamepad to Calibrate",
+    "before": "Select Gamepad to Calibrate",
+    "after": "选择要校准的游戏手柄"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1143,
+    "source": "No Gamepads Available",
+    "before": "No Gamepads Available",
+    "after": "没有可用的游戏手柄"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1147,
+    "source": "Calibrating [name] ([i]/[total])",
+    "before": "Calibrating [name] ([i]/[total])",
+    "after": "正在校准 [name]（[i]/[total]）"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1151,
+    "source": "Press or move the '[control!s]' [kind].",
+    "before": "Press or move the '[control!s]' [kind].",
+    "after": "请按下或移动“[control!s]”[kind]。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1163,
+    "source": "Open",
+    "before": "Open",
+    "after": "打开"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1167,
+    "source": "Opens the traceback.txt file in a text editor.",
+    "before": "Opens the traceback.txt file in a text editor.",
+    "after": "用文本编辑器打开 traceback.txt 文件。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1171,
+    "source": "Copy BBCode",
+    "before": "Copy BBCode",
+    "after": "复制 BBCode"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1175,
+    "source": "Copies the traceback.txt file to the clipboard as BBcode for forums like https://lemmasoft.renai.us/.",
+    "before": "Copies the traceback.txt file to the clipboard as BBcode for forums like https://lemmasoft.renai.us/.",
+    "after": "将 traceback.txt 文件以 BBCode 格式复制到剪贴板，适用于 https://lemmasoft.renai.us/ 等论坛。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1179,
+    "source": "Copy Markdown",
+    "before": "Copy Markdown",
+    "after": "复制 Markdown"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1183,
+    "source": "Copies the traceback.txt file to the clipboard as Markdown for Discord.",
+    "before": "Copies the traceback.txt file to the clipboard as Markdown for Discord.",
+    "after": "将 traceback.txt 文件以 Markdown 格式复制到剪贴板，适用于 Discord。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1187,
+    "source": "An exception has occurred.",
+    "before": "An exception has occurred.",
+    "after": "发生了一个异常。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1191,
+    "source": "Rollback",
+    "before": "Rollback",
+    "after": "回滚"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1195,
+    "source": "Attempts a roll back to a prior time, allowing you to save or choose a different choice.",
+    "before": "Attempts a roll back to a prior time, allowing you to save or choose a different choice.",
+    "after": "尝试回滚到之前的时间点，以便存档或选择其他选项。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1199,
+    "source": "Ignore",
+    "before": "Ignore",
+    "after": "忽略"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1203,
+    "source": "Ignores the exception, allowing you to continue.",
+    "before": "Ignores the exception, allowing you to continue.",
+    "after": "忽略异常并继续运行。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1207,
+    "source": "Ignores the exception, allowing you to continue. This often leads to additional errors.",
+    "before": "Ignores the exception, allowing you to continue. This often leads to additional errors.",
+    "after": "忽略异常并继续运行。这通常会导致更多错误。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1211,
+    "source": "Reload",
+    "before": "Reload",
+    "after": "重新加载"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1215,
+    "source": "Reloads the game from disk, saving and restoring game state if possible.",
+    "before": "Reloads the game from disk, saving and restoring game state if possible.",
+    "after": "尽可能保存并恢复游戏状态，然后从磁盘重新加载游戏。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1219,
+    "source": "Console",
+    "before": "Console",
+    "after": "控制台"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1223,
+    "source": "Opens a console to allow debugging the problem.",
+    "before": "Opens a console to allow debugging the problem.",
+    "after": "打开控制台以调试问题。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1227,
+    "source": "Quits the game.",
+    "before": "Quits the game.",
+    "after": "退出游戏。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1231,
+    "source": "Parsing the script failed.",
+    "before": "Parsing the script failed.",
+    "after": "解析脚本失败。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1237,
+    "source": "Click to play the video.",
+    "before": "Click to play the video.",
+    "after": "点击播放视频。"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1241,
+    "source": "Mono Audio",
+    "before": "Mono Audio",
+    "after": "单声道音频"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1245,
+    "source": "Kerning",
+    "before": "Kerning",
+    "after": "字距调整"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1249,
+    "source": "Self-Voicing and Audio",
+    "before": "Self-Voicing and Audio",
+    "after": "机器朗读与音频"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1253,
+    "source": "mono audio",
+    "before": "mono audio",
+    "after": "单声道音频"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1257,
+    "source": "font kerning",
+    "before": "font kerning",
+    "after": "字体字距"
+  },
+  {
+    "file": "common.rpy",
+    "line": 1261,
+    "source": "An error has occurred:",
+    "before": "An error has occurred:",
+    "after": "发生错误："
+  },
+  {
+    "file": "common.rpy",
+    "line": 1265,
+    "source": "An error occurred when trying to download game data:",
+    "before": "An error occurred when trying to download game data:",
+    "after": "尝试下载游戏数据时发生错误："
+  }
+]

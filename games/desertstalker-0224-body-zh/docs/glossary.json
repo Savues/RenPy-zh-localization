@@ -1,0 +1,97 @@
+{
+  "_comment": "角色名以修复后简中正文为准：Keen / Towser 使用音译；Ivy / Kitty / Fairy 延续现有正文意译。规范的“热心”“大狗”“小猫咪”等词在普通语义中仍可合法出现，因此不设为全局禁用词。",
+  "_doubling_exempt": [],
+  "characters": {
+    "Zaton": {
+      "zh": "扎顿",
+      "banned": []
+    },
+    "Zahra": {
+      "zh": "扎赫拉",
+      "banned": []
+    },
+    "Shani": {
+      "zh": "莎妮",
+      "banned": []
+    },
+    "Ain": {
+      "zh": "艾因",
+      "banned": []
+    },
+    "Emilia": {
+      "zh": "艾米莉亚",
+      "banned": [
+        "艾米丽"
+      ]
+    },
+    "Keen": {
+      "zh": "基恩",
+      "banned": []
+    },
+    "Towser": {
+      "zh": "陶瑟",
+      "banned": []
+    },
+    "Ivy": {
+      "zh": "常青藤",
+      "banned": [
+        "常春藤"
+      ]
+    },
+    "Kitty": {
+      "zh": "小猫咪",
+      "banned": []
+    },
+    "Fairy": {
+      "zh": "仙女",
+      "banned": []
+    },
+    "Kyra": {
+      "zh": "凯拉",
+      "banned": []
+    },
+    "Asha": {
+      "zh": "阿莎",
+      "banned": []
+    },
+    "Queen Merneith": {
+      "zh": "梅莉奈茨女王",
+      "banned": []
+    }
+  },
+  "terms": {
+    "Zone": {
+      "zh": "禁区",
+      "banned": []
+    },
+    "Wasteland": {
+      "zh": "废土",
+      "banned": []
+    },
+    "Decayed": {
+      "zh": "尸鬼",
+      "banned": []
+    },
+    "Raiders": {
+      "zh": "掠夺者",
+      "banned": []
+    },
+    "Mutants": {
+      "zh": "变种人",
+      "banned": []
+    },
+    "Hive": {
+      "zh": "蜂巢",
+      "banned": []
+    }
+  },
+  "_kept_verbatim": [
+    "DejaVu Sans",
+    "Opendyslexic",
+    "%b %d, %H:%M",
+    "⬆",
+    "⬇",
+    "60",
+    "30"
+  ]
+}
