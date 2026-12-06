@@ -1,0 +1,46 @@
+{
+  "_comment": "本包只覆盖 AdanGC WT + Gallery Mod 的攻略提示。角色译名与 DesertStalker 0.22.4 官方简体中文语言包对齐；官方角色名签仍保留 Shani / Fairy 等英文形式，但提示里的叙事称谓统一使用中文。",
+  "_doubling_exempt": [],
+  "characters": {
+    "Shani": {
+      "zh": "莎妮",
+      "banned": []
+    },
+    "Emilia": {
+      "zh": "艾米莉亚",
+      "banned": [
+        "艾米丽"
+      ]
+    },
+    "Fairy": {
+      "zh": "仙女",
+      "banned": []
+    },
+    "Asha": {
+      "zh": "阿莎",
+      "banned": []
+    },
+    "Kyra": {
+      "zh": "凯拉",
+      "banned": []
+    },
+    "Queen Merneith": {
+      "zh": "梅莉奈茨女王",
+      "banned": []
+    }
+  },
+  "terms": {
+    "Walkthrough + Gallery Mod": {
+      "zh": "WT + Gallery 模组",
+      "banned": []
+    },
+    "Recommended": {
+      "zh": "推荐",
+      "banned": []
+    },
+    "Affection": {
+      "zh": "好感",
+      "banned": []
+    }
+  }
+}

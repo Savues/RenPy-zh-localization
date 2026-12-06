@@ -1,0 +1,30 @@
+{
+  "slug": "desertstalker-0214-adangc-mod-zh",
+  "title": "DesertStalker 0.21.4 — AdanGC WT + Gallery 模组汉化包（非游戏本体）",
+  "author": "DesertStalker / AdanGC Mods & Ripson",
+  "renpy_version": "8.4.1",
+  "language": "schinese",
+  "language_name": "简体中文",
+  "patch_version": 1,
+  "patch_layout": "script-override",
+  "installer": "ps1",
+  "shim": "zz_adangc_zh_hints.rpy",
+  "player_readme": "RELEASE-README.md",
+  "coverage": {
+    "translated": 301,
+    "total": 301
+  },
+  "font_strategy": "game-bundled",
+  "font_assets": [],
+  "extra_checks": [
+    [
+      "python",
+      "tools/verify_catalog.py"
+    ]
+  ],
+  "_coverage_note": "300 条带攻略提示的 MOD 选项 + 1 条 Gallery 标题，共 301 条；由 tools/verify_catalog.py 核对数量、唯一性和提示变量。",
+  "_mod_note": "仅汉化 AdanGC Mods & Ripson 的 Walkthrough + Gallery Mod 0.21.4。游戏本体继续使用 DesertStalker 官方简体中文。",
+  "kind_label": "模组汉化包",
+  "content_label": "AdanGC WT + Gallery 模组简中",
+  "release_note": "《DesertStalker》游戏本体使用官方简体中文。本压缩包仅汉化 AdanGC Mods & Ripson 的 WT + Gallery Mod 0.21.4，不属于游戏本体汉化。"
+}

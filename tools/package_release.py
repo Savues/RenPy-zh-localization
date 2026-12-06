@@ -234,8 +234,16 @@ def _tree_row(glyph, name, desc, col=36):
 
 def collect(repo, slug, manifest, version, count):
     """-> [(arcname, source_path_or_None, bytes)] in a stable order."""
-    out = [("README.md", None, render_readme(manifest, slug, version, count)
-            .encode("utf-8"))]
+    player_readme = manifest.get("player_readme")
+    if player_readme:
+        readme_path = games.path_of(repo, player_readme.replace("/", os.sep))
+        if not os.path.isfile(readme_path):
+            raise SystemExit("%s: player_readme %s is missing"
+                             % (slug, player_readme))
+        readme_data = io.open(readme_path, "rb").read()
+    else:
+        readme_data = render_readme(manifest, slug, version, count).encode("utf-8")
+    out = [("README.md", None, readme_data)]
 
     lic = os.path.join(games.ROOT, "LICENSE")
     if os.path.isfile(lic):

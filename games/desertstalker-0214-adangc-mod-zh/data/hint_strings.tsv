@@ -1,0 +1,302 @@
+source	old	new	tags
+scripts/basement.rpy:1429	[adangreen]Have her take a bath	[adangreen]让她洗个澡	adangreen
+scripts/basement.rpy:1432	[adangreen]Give her a new bed	[adangreen]给她一张新床	adangreen
+scripts/basement.rpy:1662	[adangreen]"You don't need to worry. I'll keep you safe from danger."	[adangreen]"别担心，我会保护妳远离危险。"	adangreen
+scripts/basement.rpy:2322	[adangreen]Give her a proper bed [fairy2pointsh]	[adangreen]给她一张正经的床 [fairy2pointsh]	adangreen,fairy2pointsh
+scripts/basement.rpy:2414	Give her a pet bed [fairy2pointsb]	给她一张宠物床 [fairy2pointsb]	fairy2pointsb
+scripts/basement.rpy:2590	Massage her head [fairy2pointsh]	按摩她的头 [fairy2pointsh]	fairy2pointsh
+scripts/basement.rpy:2647	Remind her of her place [fairy2pointsb]	提醒她的地位 [fairy2pointsb]	fairy2pointsb
+scripts/basement.rpy:2722	Tell her to kiss Fairy [adanrec]	命令她亲吻仙女 [adanrec]	adanrec
+scripts/basement.rpy:2962	[adangreen]Treat her gently	[adangreen]温柔对待她	adangreen
+scripts/basement.rpy:2976	[adangreen]Give her some food	[adangreen]给她些食物	adangreen
+scripts/basement.rpy:2995	Try to communicate with her [adanrec]	尝试与她沟通 [adanrec]	adanrec
+scripts/basement.rpy:3034	Don't indulge her [fairypointh]	别惯着她 [fairypointh]	fairypointh
+scripts/basement.rpy:3069	"Are you feeling okay?" [fairypointh]	"妳感觉还好吗?" [fairypointh]	fairypointh
+scripts/basement.rpy:3095	"What happened to you?" [fairypointh]	"妳身上发生了什么事?" [fairypointh]	fairypointh
+scripts/basement.rpy:3131	"You don't need more." [fairypointh]	"妳不需要更多。" [fairypointh]	fairypointh
+scripts/basement.rpy:3140	"Do you enjoy serving me?" [fairypointb]	"妳喜欢服侍我吗?" [fairypointb]	fairypointb
+scripts/basement.rpy:3156	"You are under no pressure here." [fairypointh]	"在这里没有人逼迫妳。" [fairypointh]	fairypointh
+scripts/basement.rpy:3209	"Shut up." [fairypointb]	"闭嘴。" [fairypointb]	fairypointb
+scripts/basement.rpy:3279	"Your body will do just fine." [fairypointb]	"妳的身体完全合格。" [fairypointb]	fairypointb
+scripts/basement.rpy:3358	Let her eat on her own [fairypointh]	让她自己吃 [fairypointh]	fairypointh
+scripts/basement.rpy:3395	"You don't need to earn anything." [fairypointh]	"妳不需要证明什么。" [fairypointh]	fairypointh
+scripts/basement.rpy:3452	Feed her [fairypointb]	喂她吃 [fairypointb]	fairypointb
+scripts/basement.rpy:3481	Test her discipline [fairypointb]	测试她的服从性 [fairypointb]	fairypointb
+scripts/basement.rpy:3589	"You're one hungry animal." [fairypointb]	"妳真像头饿坏的畜生。" [fairypointb]	fairypointb
+scripts/basement.rpy:3973	Use your fist [fairypointb]	用你的拳头 [fairypointb]	fairypointb
+scripts/basement.rpy:4019	Test her limits [fairypointb]	测试她的极限 [fairypointb]	fairypointb
+scripts/basement.rpy:4134	"You don't. Rest now." [fairypointh]	"妳不想要，现在休息吧。" [fairypointh]	fairypointh
+scripts/basement.rpy:4161	"Be ready to serve." [fairypointb]	"随时准备服侍。" [fairypointb]	fairypointb
+scripts/bunker_overview.rpy:140	[adangreen](Optional) Investigate the apartment [adanrec](First)	[adangreen]探查公寓（可选）（第一） [adanrec]	adangreen,adanrec
+scripts/convis_ain.rpy:222	[adangreen]"I like having you here with us."	[adangreen]"我喜欢妳待在我们身边。"	adangreen
+scripts/convis_shani.rpy:101	"They have a reason for what they do." [shanihp]	"她们的反抗情有可原。" [shanihp]	shanihp
+scripts/convis_shani.rpy:137	"They're extremists and potentially dangerous. [shanisf]	"她们很激进，而且可能很危险。 [shanisf]	shanisf
+scripts/convis_zahra.rpy:150	[adangreen]Yes, tomorrow is good.	[adangreen]好，明天可以。	adangreen
+scripts/convis_zahra.rpy:444	[adangreen]Make peace	[adangreen]主动和好	adangreen
+scripts/day1.rpy:314	[adangreen]Disarm her	[adangreen]缴械	adangreen
+scripts/day1.rpy:419	[adangreen]Grope her ass	[adangreen]摸她的屁股	adangreen
+scripts/day1.rpy:739	[adangreen]Let her make up for it	[adangreen]让她补偿	adangreen
+scripts/day1.rpy:907	[adangreen]Use her	[adangreen]享用她	adangreen
+scripts/day1.rpy:1199	[adangreen]Walk down the road (Second)	[adangreen]沿道路直走（第二）	adangreen
+scripts/day1.rpy:1240	[adangreen]Enter the ruins on the right (First)	[adangreen]往右走探查废墟（第一）	adangreen
+scripts/day1.rpy:1333	[adangreen]Attack them	[adangreen]攻击他们	adangreen
+scripts/day1.rpy:1491	[adangreen]Refuel your car and drive home (Third)	[adangreen]给车加满油，然后开车回家（第三）	adangreen
+scripts/day1.rpy:1653	[adangreen]Scold and grope her	[adangreen]严厉训斥并上手教训	adangreen
+scripts/day1.rpy:1842	[adangreen]Tell [W] to kneel down	[adangreen]让[W]跪下	adangreen
+scripts/day10.rpy:411	Take a look anyway [adanrec]	坚持查看 [adanrec]	adanrec
+scripts/day10.rpy:702	[adangreen]Go	[adangreen]去	adangreen
+scripts/day10.rpy:721	[adangreen]Tell her to suck it	[adangreen]命令她口交	adangreen
+scripts/day10.rpy:1049	[adangreen]Agree	[adangreen]同意	adangreen
+scripts/day10.rpy:1127	[adangreen]"Two daughters."	[adangreen]"两个女儿。"	adangreen
+scripts/day10.rpy:1133	[adangreen]"I stopped counting..."	[adangreen]"多到数不清..."	adangreen
+scripts/day10.rpy:2653	[adangreen]Promise him a fully built shack	[adangreen]承诺给他建好棚屋	adangreen
+scripts/day10.rpy:2783	[adangreen]Promise her an improved system	[adangreen]承诺改善供水系统	adangreen
+scripts/day10.rpy:2910	[adangreen]Ask about his demands	[adangreen]询问他的要求	adangreen
+scripts/day10.rpy:3026	[adangreen]Let her become a voice for the community	[adangreen]让她成为社区代表	adangreen
+scripts/day10.rpy:3116	[adangreen]Steer him away from Kitty, promise him his own slave	[adangreen]诱导他放弃小猫咪，承诺分配专属奴隶	adangreen
+scripts/day10.rpy:3470	[adangreen]"Are you going to keep your word, too?"	[adangreen]"妳也会兑现承诺吗?"	adangreen
+scripts/day10.rpy:3668	[adangreen]"You look cute. It's good to see you." [ashaaffpoint]	[adangreen]"妳还是这么可爱，见到妳真开心。" [ashaaffpoint]	adangreen,ashaaffpoint
+scripts/day10.rpy:3687	"Why are you not on your knees yet?!" [adanred](Asha Affection -1)	"妳怎么还没跪下?!" [adanred]（阿莎好感 -1）	adanred
+scripts/day10.rpy:3771	[adangreen]Praise her [ashaaffpoint]	[adangreen]赞美她 [ashaaffpoint]	adangreen,ashaaffpoint
+scripts/day10.rpy:3804	[adangreen]Fuck her	[adangreen]操她	adangreen
+scripts/day10.rpy:3990	Degrade her [adanred](Asha Affection -1)	羞辱她 [adanred]（阿莎好感 -1）	adanred
+scripts/day10.rpy:4171	[adangreen]Let her sit up [ashaaff2points]	[adangreen]让她坐起来 [ashaaff2points]	adangreen,ashaaff2points
+scripts/day10.rpy:4184	Keep her down [adanred](Asha Affection -2)	按住她 [adanred]（阿莎好感 -2）	adanred
+scripts/day11.rpy:312	[adangreen]Stay	[adangreen]留下	adangreen
+scripts/day11.rpy:732	"You seem distraught. I hope things work out for you." [shanihp]	"妳看起来心烦意乱，我希望妳一切顺利。" [shanihp]	shanihp
+scripts/day11.rpy:757	"Why would you stay here? Pull yourself together." [shanisf]	"妳为什么要留在这里? 振作起来。" [shanisf]	shanisf
+scripts/day11.rpy:1079	[adangreen]Spend some time with her	[adangreen]花点时间陪她	adangreen
+scripts/day11.rpy:1087	Leave her [shanisf]	离开她 [shanisf]	shanisf
+scripts/day11.rpy:1263	[adangreen]Spend more time together	[adangreen]花更多时间陪她	adangreen
+scripts/day11.rpy:1384	[adangreen]Continue the mission [shanihp]	[adangreen]继续执行任务 [shanihp]	adangreen,shanihp
+scripts/day11.rpy:1395	[adanred]Go to sleep	[adanred]去睡觉	adanred
+scripts/day11.rpy:1690	[adangreen]Take a look at the skeleton	[adangreen]检查骷髅	adangreen
+scripts/day11.rpy:1751	[adangreen]Investigate more before climbing down	[adangreen]在爬下去之前进行更多的调查	adangreen
+scripts/day11.rpy:1782	[adangreen]Read the note	[adangreen]阅读笔记	adangreen
+scripts/day11.rpy:2048	[adangreen]Remove her blindfold	[adangreen]摘下她的眼罩	adangreen
+scripts/day11.rpy:2098	[adangreen]Make out with her [adanrec]	[adangreen]和她热吻 [adanrec]	adangreen,adanrec
+scripts/day11.rpy:2590	[adangreen]Look her over	[adangreen]仔细打量她	adangreen
+scripts/day11.rpy:2631	[adangreen]Take her right here	[adangreen]就在这里要她	adangreen
+scripts/day11.rpy:2699	[adangreen]Cum inside her	[adangreen]内射她	adangreen
+scripts/day11.rpy:2875	[adangreen]Look down	[adangreen]往下看	adangreen
+scripts/day11.rpy:2911	[adangreen]Stare at her tits	[adangreen]盯着她的乳房看	adangreen
+scripts/day11.rpy:2957	[adangreen]Grab boobies	[adangreen]抓她奶子	adangreen
+scripts/day11.rpy:3128	[adangreen]"You were staring at [W]'s chest. Do you want to see more?"	[adangreen]"妳刚才盯着[W]的胸看，想看得更仔细点吗?"	adangreen
+scripts/day11.rpy:3375	[adangreen]"He will never do more than that."	[adangreen]"他永远不敢做出格的事。"	adangreen
+scripts/day12.rpy:78	[adangreen]Look closer	[adangreen]仔细观察	adangreen
+scripts/day12.rpy:817	[adangreen]Impregnate her	[adangreen]让她怀孕	adangreen
+scripts/day12.rpy:1373	[adangreen]Caring path [adanrec]	[adangreen]温柔路线 [adanrec]	adangreen,adanrec
+scripts/day12.rpy:1422	[adangreen]Reverse the roles and make [A] serve Emilia [emiliapointl]	[adangreen]身份互换，让[A]伺候艾米莉亚 [emiliapointl]	adangreen,emiliapointl
+scripts/day12.rpy:1511	Let [A] continue playing with [E] [emiliapointsub]	让[A]继续和[E]玩 [emiliapointsub]	emiliapointsub
+scripts/day12.rpy:1623	[adangreen]Check her out	[adangreen]欣赏她	adangreen
+scripts/day12.rpy:1668	[adangreen]Follow her	[adangreen]跟着她	adangreen
+scripts/day13.rpy:339	Play along until he lowers his guard [adanrec]	继续配合，直到他放松戒备 [adanrec]	adanrec
+scripts/day13.rpy:2734	[adangreen]Keep staring at [W]	[adangreen]继续盯着[W]	adangreen
+scripts/day13.rpy:3902	[adangreen]Head inside	[adangreen]进入室内	adangreen
+scripts/day13.rpy:3966	[adangreen]Step back (Check Bedroom Again)	[adangreen]后退（再次检查卧室）	adangreen
+scripts/day13.rpy:3969	[adangreen]Check the radio	[adangreen]检查收音机	adangreen
+scripts/day13.rpy:4002	[adangreen]Check the note (First)	[adangreen]查看笔记（第一）	adangreen
+scripts/day13.rpy:4031	Turn it off [adangreen](Second)	关掉 [adangreen]（第二）	adangreen
+scripts/day13.rpy:4045	Step back [adangreen](Last and go to the bedroom again)	后退 [adangreen]（最后，再回卧室）	adangreen
+scripts/day13.rpy:4134	Check the kitchen [adangreen](Second)	检查厨房 [adangreen]（第二）	adangreen
+scripts/day13.rpy:4137	[adangreen]Approach the body	[adangreen]靠近尸体	adangreen
+scripts/day13.rpy:4140	Check the bedroom [adangreen](First)	检查卧室 [adangreen]（第一）	adangreen
+scripts/day13.rpy:4143	Check the entrance [adangreen](Third)	检查入口 [adangreen]（第三）	adangreen
+scripts/day13.rpy:4181	[adangreen]Run out	[adangreen]跑出去	adangreen
+scripts/day13.rpy:4188	[adanred]Kill this...creature (Game Over)	[adanred]杀了这个...怪物（游戏结束）	adanred
+scripts/day13.rpy:4223	[adangreen]Turn it off	[adangreen]关掉	adangreen
+scripts/day13.rpy:4234	[adangreen]Go back (To The Kitchen again)	[adangreen]返回（再回厨房）	adangreen
+scripts/day13.rpy:4287	[adangreen]Leave the apartment	[adangreen]离开公寓	adangreen
+scripts/day13.rpy:4879	[adangreen]Surprise the Queen	[adangreen]给女王惊喜	adangreen
+scripts/day13.rpy:5279	The Queen is assertive. [adangreen](MC is equal to Queen)	女王行事自信。 [adangreen]（男主与女王地位相当）	adangreen
+scripts/day13.rpy:5283	The Queen behaves timidly. [adangreen](MC dominates Queen)	女王行事羞怯。 [adangreen]（男主支配女王）	adangreen
+scripts/day14.rpy:437	[adangreen]Yes	[adangreen]是	adangreen
+scripts/day14.rpy:480	[adangreen]Yes [adanrec]	[adangreen]是 [adanrec]	adangreen,adanrec
+scripts/day14.rpy:773	[adangreen]Eat her out	[adangreen]给她口交	adangreen
+scripts/day14.rpy:1263	[adangreen]Fill her up	[adangreen]灌满她	adangreen
+scripts/day14.rpy:1448	[adangreen]Put it in	[adangreen]插进去	adangreen
+scripts/day14.rpy:1744	[adangreen]Do her	[adangreen]满足她	adangreen
+scripts/day14.rpy:2259	[adangreen]"A cylinder made of metal and glass, glowing with ominous light."	[adangreen]"一个由金属和玻璃制成的圆柱体，散发着不祥的光芒。"	adangreen
+scripts/day14.rpy:3341	[adangreen]Commend her	[adangreen]称赞她	adangreen
+scripts/day15.rpy:99	[adangreen]Let her go on	[adangreen]让她继续	adangreen
+scripts/day15.rpy:201	[adangreen]Touch her	[adangreen]触摸她	adangreen
+scripts/day15.rpy:413	[adangreen]Take her somewhere	[adangreen]带她去某个地方	adangreen
+scripts/day15.rpy:2006	[adangreen]I would like that.	[adangreen]我想要那样。	adangreen
+scripts/day16.rpy:107	[adangreen]Use her [adanrec]	[adangreen]享用她 [adanrec]	adangreen,adanrec
+scripts/day16.rpy:780	"I apologize for mistreating you back then." [adanrec]	"我为之前亏待妳的事道歉。" [adanrec]	adanrec
+scripts/day16.rpy:835	"You're right. But this is the reality we live in." [adanrec]	"妳说得对，但这就是我们生活的现实。" [adanrec]	adanrec
+scripts/day16.rpy:1705	"You look gorgeous, Lirah." [adanrec]	"妳美极了，莉拉。" [adanrec]	adanrec
+scripts/day16.rpy:1863	"We found each other attractive, and so I made the first step." [adanrec]	"我们互相吸引，于是我主动出击。" [adanrec]	adanrec
+scripts/day16.rpy:1997	[adangreen]"Were you going to touch me?"	[adangreen]"妳刚才是想摸我吗?"	adangreen
+scripts/day16.rpy:2203	[adangreen]Praise her	[adangreen]赞美她	adangreen
+scripts/day16.rpy:2498	[adangreen]Cum inside her [adanrec]	[adangreen]内射她 [adanrec]	adangreen,adanrec
+scripts/day16.rpy:2560	[adangreen]Clean her mouth and make out with her	[adangreen]擦干净她的嘴，并和她接吻	adangreen
+scripts/day16.rpy:2733	[adangreen]Stay silent	[adangreen]保持沉默	adangreen
+scripts/day16.rpy:3204	Release on Lirah [adanrec]	射在莉拉身上 [adanrec]	adanrec
+scripts/day16.rpy:3313	[adangreen]Tell her whilst having fun with her	[adangreen]跟她调情，然后告诉她这件事	adangreen
+scripts/day16.rpy:3336	[adangreen]"Lirah is a lovely girl. She was interested in finding out more"	[adangreen]"莉拉是个可爱的女孩，她当时很想深入了解。"	adangreen
+scripts/day16.rpy:3516	[adangreen]Take her	[adangreen]占有她	adangreen
+scripts/day16.rpy:3956	[adangreen]"Fine, you little minx."	[adangreen]"行啊，妳个小妖精。"	adangreen
+scripts/day16.rpy:5515	"Straight from the tap it is." [adanrec]	"直接喝原味的。" [adanrec]	adanrec
+scripts/day16.rpy:5634	[adangreen]Be respectful	[adangreen]尊重她	adangreen
+scripts/day16.rpy:5732	Send her off alone [adanrec]	让她独自离开 [adanrec]	adanrec
+scripts/day16.rpy:6372	[adangreen]Listen to her	[adangreen]听她的话	adangreen
+scripts/day17.rpy:223	[adangreen]Look at her	[adangreen]看看她	adangreen
+scripts/day18.rpy:53	[adangreen]Invite her to the discussion [emiliapointl]	[adangreen]邀请她参与讨论 [emiliapointl]	adangreen,emiliapointl
+scripts/day18.rpy:82	[adangreen]"I have questions for Emilia, not for the slave." [emilia2pointsl]	[adangreen]"我要问的是艾米莉亚这个人，不是问奴隶。" [emilia2pointsl]	adangreen,emilia2pointsl
+scripts/day18.rpy:181	Have her massage [S] [emiliapointsub]	让她给[S]按摩 [emiliapointsub]	emiliapointsub
+scripts/day18.rpy:348	[adangreen]"That's not why I care for you."	[adangreen]"这不是我在乎妳的原因。"	adangreen
+scripts/day18.rpy:460	[adangreen]Pull her closer [adanrec]	[adangreen]把她拉近 [adanrec]	adangreen,adanrec
+scripts/day18.rpy:543	[adangreen]Accept the offer	[adangreen]接受提议	adangreen
+scripts/day18.rpy:687	[adangreen]See what she does	[adangreen]看她怎么做	adangreen
+scripts/day18.rpy:1158	[adangreen]Compliment her eyes	[adangreen]赞美她的眼睛	adangreen
+scripts/day18.rpy:1249	Have fun with the girl [adanrec]	和这个女孩找点乐子 [adanrec]	adanrec
+scripts/day18.rpy:1454	[adangreen]"Nonsense. You can do more."	[adangreen]"胡说，你能做得更多。"	adangreen
+scripts/day18.rpy:1975	[adangreen]Greet her properly	[adangreen]好好地问候她	adangreen
+scripts/day18.rpy:2040	[adangreen]"I will see you later tonight."	[adangreen]"今晚稍后我会来见妳。"	adangreen
+scripts/day18.rpy:2066	[adangreen]"I will see her later tonight."	[adangreen]"今晚稍后我会去见她。"	adangreen
+scripts/day18.rpy:2666	[adangreen]Continue in her bedroom	[adangreen]在她卧室里继续	adangreen
+scripts/day18.rpy:3843	[adangreen]Take the offer	[adangreen]接受这份提议	adangreen
+scripts/day18.rpy:3846	[adangreen]Reward Emilia instead [emiliapointl][adanrec]	[adangreen]奖励艾米莉亚 [emiliapointl] [adanrec]	adangreen,emiliapointl,adanrec
+scripts/day18.rpy:3850	[adangreen]Check out your wife (First)	[adangreen]查看你的妻子（第一）	adangreen
+scripts/day18.rpy:4172	[adangreen]"Today, you don't have to hold back." [emiliapointl]	[adangreen]"今天，妳不必克制。" [emiliapointl]	adangreen,emiliapointl
+scripts/day18.rpy:4188	"Remember your place..." [emiliapointsub]	"记住妳的身份..." [emiliapointsub]	emiliapointsub
+scripts/day18.rpy:4571	[adangreen]Cum inside	[adangreen]射里面	adangreen
+scripts/day18.rpy:5149	Subdue her [adanrec]	征服她 [adanrec]	adanrec
+scripts/day18.rpy:5961	Cum inside her [adanrec]	内射她 [adanrec]	adanrec
+scripts/day18.rpy:6533	[adangreen]Make out with her	[adangreen]和她热吻	adangreen
+scripts/day18.rpy:6994	[adangreen]Keep looking	[adangreen]继续看	adangreen
+scripts/day19.rpy:2447	"Put your hands on me again, and you'll regret it." [adanrec]	"再敢碰我，你会后悔。" [adanrec]	adanrec
+scripts/day19.rpy:3466	"I'll take a bag." [adanrec]	"我要一袋。" [adanrec]	adanrec
+scripts/day19.rpy:7526	Join him [adanrec]	加入他 [adanrec]	adanrec
+scripts/day19.rpy:7597	[adangreen]Say nothing	[adangreen]沉默	adangreen
+scripts/day2.rpy:256	[adangreen]"I found an ancient relic."	[adangreen]"我找到一件古文物。"	adangreen
+scripts/day2.rpy:267	[adangreen]"I found something. What do I get in return?"	[adangreen]"我找到了点东西，我能得到什么回报?"	adangreen
+scripts/day2.rpy:357	[adangreen]"Thank you, Queen Merneith."	[adangreen]"感谢您，梅莉奈茨女王。"	adangreen
+scripts/day2.rpy:423	Do as she says [queendm]	服从她的命令 [queendm]	queendm
+scripts/day2.rpy:426	Do it reluctantly [queensb]	勉强服从 [queensb]	queensb
+scripts/day2.rpy:674	"Whatever happens, I got your back." [shanihp]	"无论发生什么，我都会保护妳。" [shanihp]	shanihp
+scripts/day2.rpy:688	"Don't be afraid, have confidence in your skills." [shanisf]	"无需畏惧，相信妳的实力。" [shanisf]	shanisf
+scripts/day2.rpy:819	[adangreen]Look at the impaled skull (First)	[adangreen]观察刺穿的头骨（第一）	adangreen
+scripts/day2.rpy:829	[adangreen]Inspect the bones on the ground (Second)	[adangreen]检查地上的骸骨（第二）	adangreen
+scripts/day2.rpy:840	[adangreen]Check out the torches and braziers (Third)	[adangreen]查看火盆与火把（第三）	adangreen
+scripts/day2.rpy:1041	[adanred]Kill the mummy	[adanred]杀死木乃伊	adanred
+scripts/day2.rpy:1098	[adangreen]Help [S] first	[adangreen]先救[S]	adangreen
+scripts/day2.rpy:1258	"Try to make the world a better place while you're here." [shanihptwo]	"试着在妳活着的时候，让世界变得更美好。" [shanihptwo]	shanihptwo
+scripts/day2.rpy:1272	"You can't help everyone. But you should do your best." [shanihptwo]	"妳无法帮助所有人，但妳应该尽力而为。" [shanihptwo]	shanihptwo
+scripts/day2.rpy:1286	"Take care of yourself first. Then worry about others." [shanisftwo]	"先照顾好自己，再担心别人。" [shanisftwo]	shanisftwo
+scripts/day2.rpy:1299	"You are free. You don't owe this world anything." [shanisf3]	"妳是自由的，不欠这个世界任何东西。" [shanisf3]	shanisf3
+scripts/day2.rpy:1447	[adangreen]"Sit down... for now."	[adangreen]"先坐下...等我吃完。"	adangreen
+scripts/day20.rpy:269	[adangreen]Resist	[adangreen]抵抗	adangreen
+scripts/day20.rpy:646	"Hurt your wrists?" [adanrec]	"手腕疼了吗?" [adanrec]	adanrec
+scripts/day20.rpy:855	[adangreen]Endure it	[adangreen]忍耐	adangreen
+scripts/day20.rpy:4111	[adangreen]Comfort her	[adangreen]给予安慰	adangreen
+scripts/day20.rpy:4648	Allow her [adanrec]	允许她 [adanrec]	adanrec
+scripts/day20.rpy:4867	Use her [adanrec]	享用她 [adanrec]	adanrec
+scripts/day20.rpy:5436	[adangreen]Cum inside [A]	[adangreen]内射[A]	adangreen
+scripts/day20.rpy:5566	[adangreen]"Yes..."	[adangreen]"好..."	adangreen
+scripts/day20.rpy:6041	Check out Pepper [adanrec]	打量胡椒 [adanrec]	adanrec
+scripts/day20.rpy:6065	[adangreen]Tell her to follow you	[adangreen]叫她跟你走	adangreen
+scripts/day21.rpy:390	"I was his apprentice. Let us pass through." [adanrec]	"我曾是他的学徒，给我们让路。" [adanrec]	adanrec
+scripts/day21.rpy:1468	[adangreen]Hold her close [adanrec]	[adangreen]搂得更近 [adanrec]	adangreen,adanrec
+scripts/day21.rpy:3910	[adangreen]"Maybe this does not have to end." [adanrec]	[adangreen]"也许这一切还没结束。" [adanrec]	adangreen,adanrec
+scripts/day21.rpy:3921	"Our chapter." [adanrec]	"属于我们的篇章。" [adanrec]	adanrec
+scripts/day3.rpy:197	[adangreen]Continue the introduction privately.	[adangreen]私下继续介绍	adangreen
+scripts/day3.rpy:670	[adangreen]Let her go	[adangreen]放她走	adangreen
+scripts/day3.rpy:766	[adangreen]Kill him	[adangreen]杀了他	adangreen
+scripts/day3.rpy:985	[adangreen]Save the raider	[adangreen]救下掠夺者	adangreen
+scripts/day4.rpy:59	[adangreen]Compliment her	[adangreen]赞美她	adangreen
+scripts/day4.rpy:200	"You deserve it." [emiliapointl]	"这是妳应得的。" [emiliapointl]	emiliapointl
+scripts/day4.rpy:225	"We expect you to do your work." [emiliapointl]	"我们期待妳好好工作。" [emiliapointl]	emiliapointl
+scripts/day4.rpy:250	"Do not get complacent..." [emiliapointsub]	"不要恃宠而骄..." [emiliapointsub]	emiliapointsub
+scripts/day4.rpy:327	[adangreen]Play with her for a bit	[adangreen]玩弄她	adangreen
+scripts/day4.rpy:386	[adangreen]Undress and fuck her	[adangreen]脱掉衣服操她	adangreen
+scripts/day4.rpy:899	[adangreen]"Make out"	[adangreen]"亲热"	adangreen
+scripts/day4.rpy:929	[adangreen]Make out	[adangreen]亲热	adangreen
+scripts/day4.rpy:991	[adangreen]Push her down	[adangreen]推倒她	adangreen
+scripts/day4.rpy:1226	Kiss her hand [mcsubqueen]	亲吻她的手 [mcsubqueen]	mcsubqueen
+scripts/day4.rpy:1279	Lose your temper [mcdomqueen]	怒而抗命 [mcdomqueen]	mcdomqueen
+scripts/day4.rpy:1496	[adangreen]Grope her	[adangreen]抚摸她	adangreen
+scripts/day4.rpy:1542	[adangreen]Stop her	[adangreen]阻止她	adangreen
+scripts/day5.rpy:178	[adangreen]Spank [A]	[adangreen]打[A]屁股	adangreen
+scripts/day5.rpy:238	[adangreen]Harder!	[adangreen]用力!	adangreen
+scripts/day5.rpy:332	[adangreen]Do it.	[adangreen]去做吧。	adangreen
+scripts/day5.rpy:705	[adangreen]Go to Old Cairo	[adangreen]前往古开罗	adangreen
+scripts/day5.rpy:1025	[adangreen]Try to help her	[adangreen]试着帮助她	adangreen
+scripts/day5.rpy:1496	[adangreen]"Who do you have in those cages?"	[adangreen]"那些笼子里关的是谁?"	adangreen
+scripts/day5.rpy:1527	[adangreen]Take her home	[adangreen]带她回家	adangreen
+scripts/day5.rpy:1823	[adangreen]"You never let go of women."	[adangreen]"你对女人从来不肯放手。"	adangreen
+scripts/day5.rpy:1877	[adangreen]"Why did you bring me here?"	[adangreen]"你为什么带我来这里?"	adangreen
+scripts/day5.rpy:1968	[adangreen]Take the map	[adangreen]接过地图	adangreen
+scripts/day5.rpy:2152	[adangreen]Explain	[adangreen]解释	adangreen
+scripts/day5.rpy:2375	[adangreen]"I'm getting us a new car"	[adangreen]"我要给我们搞辆新车。"	adangreen
+scripts/day5.rpy:3207	[adangreen]Send her to Kyra	[adangreen]让她去找[Ky]	adangreen
+scripts/day5.rpy:3729	[adangreen]Kick the guy out	[adangreen]让他滚出去	adangreen
+scripts/day5.rpy:3989	[adangreen]You are such a turn on	[adangreen]妳真让人兴奋	adangreen
+scripts/day5.rpy:4679	[adangreen]"Take care of me."	[adangreen]"伺候我。"	adangreen
+scripts/day5.rpy:4824	[adangreen]"Serve me."	[adangreen]"服侍我。"	adangreen
+scripts/day5.rpy:5405	Turn the other cheek [shanihptwo]	以德报怨 [shanihptwo]	shanihptwo
+scripts/day5.rpy:5431	Disproportionate punishment [shanihp]	惩罚过重 [shanihp]	shanihp
+scripts/day5.rpy:5456	Law and order [shanisf]	法律和秩序 [shanisf]	shanisf
+scripts/day5.rpy:5477	An eye for an eye [shanisftwo]	以眼还眼 [shanisftwo]	shanisftwo
+scripts/day5.rpy:5869	[adangreen]Yes, enable [S]'s point of view [adanrec]	[adangreen]是，启用[S]视角 [adanrec]	adangreen,adanrec
+scripts/day5.rpy:6318	[adangreen]Reach for her hand	[adangreen]触碰她的手	adangreen
+scripts/day6.rpy:127	[adangreen]"...and this time it's mine."	[adangreen]"...而这次是我的。"	adangreen
+scripts/day6.rpy:181	[adangreen]"Maybe..."	[adangreen]"也许我会的..."	adangreen
+scripts/day6.rpy:280	[adangreen]Encourage her	[adangreen]鼓励她	adangreen
+scripts/day6.rpy:714	[adangreen]Show her that she is	[adangreen]用行动肯定她的美丽	adangreen
+scripts/day6.rpy:956	[adangreen]"I need your help with something."	[adangreen]"我有件事需要妳帮忙。"	adangreen
+scripts/day6.rpy:1137	[adangreen]"We will have a lot of fun."	[adangreen]"我们会玩得很开心。"	adangreen
+scripts/day6.rpy:1639	[adangreen]Stay the night and chat	[adangreen]留宿夜谈	adangreen
+scripts/day6.rpy:1882	[adangreen]"The Queen's army is strong enough."	[adangreen]"女王的军队足够强大。"	adangreen
+scripts/day6.rpy:1909	[adangreen]"The Queen should look for allies."	[adangreen]"女王应该寻找盟友。"	adangreen
+scripts/day7.rpy:2218	[adangreen]Raise your hand	[adangreen]举起你的手	adangreen
+scripts/day7.rpy:2240	Agree on a new rule [emiliapointl]	商量新规则 [emiliapointl]	emiliapointl
+scripts/day7.rpy:2272	Dictate a new rule [emiliapointsub]	制定新规则 [emiliapointsub]	emiliapointsub
+scripts/day7.rpy:2530	"She's great, especially in bed. Your wife isn't bad either. I remember her..." [adanrec]	"她很棒，特别是床上功夫。你妻子其实也不错。我还记得她..." [adanrec]	adanrec
+scripts/day7.rpy:2595	[adangreen]Look at her ass	[adangreen]欣赏她的屁股	adangreen
+scripts/day7.rpy:2713	[adangreen]"I won't say no to that, but these two have to leave."	[adangreen]"我可不会拒绝妳，但这两个人必须离开。"	adangreen
+scripts/day7.rpy:2736	[adangreen]"Sure, they won't mind us."	[adangreen]"当然，他们不会介意的。"	adangreen
+scripts/day8.rpy:669	[adangreen]"She has not finished her training yet, which is why I have always have tried to restrain myself."	[adangreen]"她还没完成训练，所以我一直在克制自己。"	adangreen
+scripts/day8.rpy:724	[adangreen]"Of course I am interested, but until today, we have focused on her training."	[adangreen]"我当然感兴趣，但直到今天，我们一直专注于她的训练。"	adangreen
+scripts/day8.rpy:738	[adangreen]"We will talk about it, eventually."	[adangreen]"我们迟早会谈这个问题。"	adangreen
+scripts/day8.rpy:924	[adangreen]"What's wrong?"	[adangreen]"怎么了?"	adangreen
+scripts/day8.rpy:946	[adangreen]"Did I forget your bedtime story?"	[adangreen]"我忘了给妳讲睡前故事吗?"	adangreen
+scripts/day8.rpy:1958	[adangreen]"I will help your people as long as you swear not to start a conflict."	[adangreen]"只要妳承诺不主动挑起冲突，我就帮助妳们。"	adangreen
+scripts/day8.rpy:2025	[adangreen]Take her top off	[adangreen]把她的上衣脱掉	adangreen
+scripts/day8.rpy:2091	[adangreen]Take off her top	[adangreen]脱掉她的上衣	adangreen
+scripts/day8.rpy:3028	[adangreen]"And I didn't expect someone like you to dye her hair..."	[adangreen]"我也没想到妳这样的人会染发..."	adangreen
+scripts/day8.rpy:3115	[adangreen]Convince her to take off her coat	[adangreen]说服她脱下外套	adangreen
+scripts/day8.rpy:3188	[adangreen]Feel her up	[adangreen]爱抚她	adangreen
+scripts/day9.rpy:14	"How can I help?" [adanrec]	"需要我帮什么忙?" [adanrec]	adanrec
+scripts/day9.rpy:639	"We would have a good time together." [adanrec]	"我们会度过一个难忘的时光。" [adanrec]	adanrec
+scripts/day9.rpy:663	"I would give you what you really want." [adanrec]	"我会满足妳内心真正的渴望。（诚实）" [adanrec]	adanrec
+scripts/day9.rpy:1276	[adangreen]Cheer her up [adanrec]	[adangreen]让她振作起来 [adanrec]	adangreen,adanrec
+scripts/family.rpy:299	"...and I was still hard up." [adanrec]	"...而且我当时硬的不行。" [adanrec]	adanrec
+scripts/family.rpy:906	[adangreen]Tell her to come closer	[adangreen]让她靠近点	adangreen
+scripts/family.rpy:1235	[adangreen]"Damn..."	[adangreen]"要命..."	adangreen
+scripts/family.rpy:1335	[adangreen]"You look quite attractive."	[adangreen]"妳看起来真迷人。"	adangreen
+scripts/family.rpy:1373	[adangreen]Go along with Nadia's joke	[adangreen]配合娜迪亚的玩笑	adangreen
+scripts/family.rpy:1445	[adangreen]"I agree. I want to feel it."	[adangreen]"我赞同，真想亲手验证下质感。"	adangreen
+scripts/family.rpy:1508	Send Omar out [adanrec]	支开奥马尔 [adanrec]	adanrec
+scripts/family.rpy:1850	[adangreen]Kiss her hand [adanrec]	[adangreen]亲吻她的手 [adanrec]	adangreen,adanrec
+scripts/family.rpy:2144	[adangreen]"I'm just helping you relax"	[adangreen]"我只是想帮妳放松。"	adangreen
+scripts/family.rpy:2160	Play on her jealousy [adanrec]	挑拨她的嫉妒 [adanrec]	adanrec
+scripts/harem.rpy:561	Eat her out [adanrec]	给她口交 [adanrec]	adanrec
+scripts/harem.rpy:682	Finish inside [E] [adanrec]	内射[E] [adanrec]	adanrec
+scripts/harem.rpy:1292	[adangreen]Cum inside her pussy	[adangreen]射到她小穴里	adangreen
+scripts/home.rpy:271	[adangreen]Sleeping blowjob	[adangreen]睡奸深喉	adangreen
+scripts/home.rpy:322	[adangreen]Have sex	[adangreen]做爱	adangreen
+scripts/home.rpy:511	[adangreen]Offer a massage	[adangreen]提供按摩	adangreen
+scripts/home.rpy:853	[adangreen]Choose [E] (You can see both scenes)	[adangreen]选择[E]（可观看两个场景）	adangreen
+scripts/home.rpy:1007	[adangreen]Try your best	[adangreen]全力以赴	adangreen
+scripts/home.rpy:1011	[adangreen]Get distracted	[adangreen]心不在焉	adangreen
+scripts/home.rpy:2121	[adangreen]Have some fun with her	[adangreen]和她找点乐子	adangreen
+scripts/kitchen.rpy:1589	[adangreen]"You could say that."	[adangreen]"妳可以这么说。"	adangreen
+scripts/mutants.rpy:530	[adangreen]"I didn't think you'd slurp on my cock like this."	[adangreen]"我没想到妳会这样吮吸我的肉棒。"	adangreen
+scripts/mutants.rpy:656	Guide her slowly [adanrec]	缓慢引导她 [adanrec]	adanrec
+scripts/mutants.rpy:1321	[adangreen]Just do it	[adangreen]直接行动	adangreen
+scripts/mutants.rpy:1380	[adangreen]Use her thighs	[adangreen]利用她的大腿	adangreen
+scripts/mutants.rpy:1410	[adangreen]"Praise her"	[adangreen]"称赞她"	adangreen
+scripts/palace.rpy:836	[adangreen]Approach her	[adangreen]靠近她	adangreen
+mod gallery title	Breeding the Queen	女王受孕	gallery
