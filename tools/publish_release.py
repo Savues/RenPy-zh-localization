@@ -179,10 +179,10 @@ def git_remote_repo():
 def render_body(rows, version, repo):
     """Generic on purpose -- see the module docstring."""
     lines = [
-        "## Ren&#39;Py 游戏中文汉化补丁 %s" % version,
+        "## Ren&#39;Py 游戏中文汉化补丁与模组汉化包 %s" % version,
         "",
-        "一个 Release 收录**全部**已收录游戏的汉化补丁，每个游戏一个独立压缩包。",
-        "新增游戏只会往这个列表里加一行，不会多出一个 Release。",
+        "一个 Release 收录本仓库已整理的游戏汉化补丁和第三方模组汉化包，",
+        "每个项目一个独立压缩包。新增项目只会往这个列表里加一行，不会多出一个 Release。",
         "",
         "| 类型 | 游戏 | 内容 | 版本 | 压缩包 |",
         "|---|---|---|---|---|",
@@ -197,16 +197,39 @@ def render_body(rows, version, repo):
                      % (kind_label,
                         game, what, r["version"], r["asset"]))
 
+    notes = []
+    seen = set()
+    for r in rows:
+        note = r.get("manifest", {}).get("release_note")
+        if not note or note in seen:
+            continue
+        seen.add(note)
+        notes.append((r["title"] if r["kind"] == "patch" else r["for_title"], note))
+    if notes:
+        lines += ["", "### 模组汉化包说明", ""]
+        for title, note in notes:
+            lines += ["> **%s**：%s" % (title, note), ""]
+
     optional = any(r["kind"] == "extra" for r in rows)
+    has_mod = any(
+        r["kind"] == "patch"
+        and r.get("manifest", {}).get("kind_label") not in (None, "主包")
+        for r in rows
+    )
     lines += [
-        "",
         "### 安装",
         "",
-        "**主包**是直接覆盖用的：解压后把里面的 `game/` 文件夹内容复制到游戏的",
+        "**游戏汉化主包**是直接覆盖用的：解压后把里面的 `game/` 文件夹内容复制到游戏的",
         "`game/` 文件夹，选择覆盖即可。不需要 Python、安装器或联网，中文字体已包含在",
         "包内。每个包里的 `README.md` 写有该游戏的详细步骤与常见问题。",
         "",
     ]
+    if has_mod:
+        lines += [
+            "**模组汉化包**不是游戏本体汉化，也不属于游戏汉化主包。请按压缩包内",
+            "`README.md` 的步骤安装，不要把它当成替换游戏脚本的本体汉化补丁。",
+            "",
+        ]
     if optional:
         lines += [
             "**可选包**是第三方 MOD 的汉化，与主补丁**没有依赖关系**，装不装都行，",
@@ -231,6 +254,7 @@ def render_body(rows, version, repo):
         "授权状况。",
         "",
         "各压缩包不包含游戏的程序文件、图像、音频或原始脚本，只包含翻译补丁与中文字体。",
+        "模组汉化包还会包含该第三方模组自身所需的脚本与界面资源，但不包含游戏本体文件。",
         "请勿将补丁与游戏本体一同分发。中文字体的版权声明见各包内的 `FONT-LICENSE.txt`。",
         "",
         "---",
@@ -324,13 +348,13 @@ def main():
         rid = rel["id"]
         print("updating release %d" % rid)
         st, _ = gh.update_release(
-            rid, name="Ren'Py 游戏中文汉化补丁 %s" % tag, body=body)
+            rid, name="Ren'Py 游戏中文汉化补丁与模组汉化包 %s" % tag, body=body)
         if st not in (200, 201):
             sys.exit("update failed: %s" % st)
         have = {a["name"]: a for a in rel.get("assets", [])}
     elif st == 404:
         st, rel = gh.create_release(
-            tag, sha, "Ren'Py 游戏中文汉化补丁 %s" % tag, body)
+            tag, sha, "Ren'Py 游戏中文汉化补丁与模组汉化包 %s" % tag, body)
         if st not in (200, 201):
             sys.exit("create failed: %s\n%s" % (st, rel))
         rid = rel["id"]

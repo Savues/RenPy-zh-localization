@@ -1,6 +1,7 @@
 # Ren'Py 游戏中文本地化
 
 Ren'Py（视觉小说）游戏的中文汉化补丁。每个游戏一个独立目录，共用同一套工具链。
+仓库也收录第三方模组的汉化包；这类条目会明确标注，**不代表游戏本体由本仓库汉化**。
 
 本仓库自己写下的每一句译文都由人工逐条撰写，**未使用任何机器翻译或在线翻译 API**。
 
@@ -31,9 +32,12 @@ Ren'Py（视觉小说）游戏的中文汉化补丁。每个游戏一个独立�
 | [The Inn 1.02.01-2](games/theinn-10201/) | theinn | 简体中文 | translate 块 | ✅ 100% | 5,421 条 |
 | [TOXICity 0.22.0](games/toxicity-0220/) | Ils Productions | 简体中文 | 脚本覆盖 | ✅ 100% | 28,524 条 |
 | [Wartribe Academy 2.0.3](games/wartribeacademy-0203/) | 3 Pood Productions | 简体中文 | 脚本覆盖 | ⚠️ 123 条未译 | 61,417 条 |
-| [WildCats 0.4 (BladeSSR Mod)](games/wildcats-04/) | BladeSSR / WildCats | 简体中文 | 脚本覆盖 | ✅ 100% | 150 条 |
+| [WildCats 0.4 — BladeSSR 模组汉化包](games/wildcats-04/) | BladeSSR / WildCats | 简体中文 | 脚本覆盖 | ✅ 100% | 150 条 |
 | *（来加一个？）* | | | | | |
 <!-- games:end -->
+
+> **WildCats 0.4 特别说明**：该条目汉化的是第三方 **BladeSSR 多功能模组**，
+> 不是游戏本体汉化。《WildCats 0.4》游戏本体本身已自带官方简体中文。
 
 > 覆盖率 = 已译条目 ÷ 全部可译条目。「方案」一列说明这款游戏用哪种方式打补丁：
 > `translate 块` 是游戏自带翻译模板时的做法，译文库是**构建输入**，`check.py` 能拿它
